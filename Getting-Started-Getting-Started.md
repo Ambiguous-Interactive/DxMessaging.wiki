@@ -182,6 +182,7 @@ Checklist:
 
 ## Next Steps
 
+- [[..-Concepts-Mental-Model|Mental Model]] - Understand the philosophy behind DxMessaging
 - [[Visual-Guide|Visual Guide]]
 - [[..-Reference-Quick-Reference|Quick Reference]]
 - [[..-Guides-Diagnostics|Diagnostics]]

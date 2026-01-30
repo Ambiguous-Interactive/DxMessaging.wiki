@@ -143,7 +143,8 @@ Registration cleanup is automatic. Messages are type-safe.
 ## Next Steps
 
 - **Understand What You Did**
-  - -> [[Getting-Started|Getting Started Guide]] (10 min) - Full explanation with mental models
+  - -> [[..-Concepts-Mental-Model|Mental Model]] (10 min) - Philosophy and first principles
+  - -> [[Getting-Started|Getting Started Guide]] (10 min) - Full explanation with examples
   - -> [[Visual-Guide|Visual Guide]] (5 min) - Pictures and analogies
 - **Try Real Examples**
   - -> [Mini Combat sample](https://github.com/wallstop/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) - Working combat example

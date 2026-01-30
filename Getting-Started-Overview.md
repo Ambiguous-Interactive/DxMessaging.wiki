@@ -142,6 +142,7 @@ _ = Token.RegisterBroadcastWithoutSource<TookDamage>(
 
 ### Start Here
 
+- -> [[..-Concepts-Mental-Model|Mental Model]] (10 min) - Philosophy and first principles
 - -> [[Visual-Guide|Visual Guide]] (5 min) - Beginner-friendly introduction
 - -> [[Getting-Started|Getting Started]] (10 min) - Complete guide
 - -> [[Quick-Start|Quick Start]] (5 min) - Working example
