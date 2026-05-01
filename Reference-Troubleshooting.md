@@ -1,6 +1,6 @@
-# Troubleshooting — Common Issues & Solutions
+# Troubleshooting -- Common Issues & Solutions
 
-[[..-Getting-Started|← Back to Index]] | [[Faq|FAQ]] | [[..-Getting-Started-Getting-Started|Getting Started]] | [[Glossary]]
+[[..-Getting-Started|Back to Index]] | [[Faq|FAQ]] | [[..-Getting-Started-Getting-Started|Getting Started]] | [[Glossary]]
 
 ---
 
@@ -28,7 +28,7 @@ Unexpected ordering
 - Check `priority` values on registrations; lower runs earlier. Same priority is registration order.
 - Interceptors always precede handlers and can cancel; confirm interceptors return `true`.
 
-Double registration or over‑deregistration warnings
+Double registration or over-deregistration warnings
 
 - Avoid calling stage/enable multiple times; pair registrations and lifecycles consistently.
 - Review logs with `bus.Log.Enabled = true` to see the registration history.
@@ -36,7 +36,7 @@ Double registration or over‑deregistration warnings
 Allocations/boxing
 
 - Prefer struct messages implementing the generic interfaces: `I*Message<T>`.
-- Use by‑ref handler overloads to avoid copies.
+- Use by-ref handler overloads to avoid copies.
 
 Emitting while disabled
 
@@ -51,13 +51,13 @@ Diagnostics overhead
 ## Related Documentation
 
 - **Get Unstuck**
-  - → [[Faq|FAQ]] — Common questions answered
-  - → [[..-Getting-Started-Getting-Started|Getting Started]] — Learn the basics
-  - → [[Glossary]] — Understand the terminology
+  - to [[Faq|FAQ]] -- Common questions answered
+  - to [[..-Getting-Started-Getting-Started|Getting Started]] -- Learn the basics
+  - to [[Glossary]] -- Understand the terminology
 - **Debug & Inspect**
-  - → [[..-Guides-Diagnostics|Diagnostics]] — Inspector tools and debugging
-  - → [[..-Concepts-Listening-Patterns|Listening Patterns]] — Verify you're listening correctly
-  - → [[..-Concepts-Message-Types|Message Types]] — Ensure you're using the right type
+  - to [[..-Guides-Diagnostics|Diagnostics]] -- Inspector tools and debugging
+  - to [[..-Concepts-Listening-Patterns|Listening Patterns]] -- Verify you're listening correctly
+  - to [[..-Concepts-Message-Types|Message Types]] -- Ensure you're using the right type
 - **Examples**
-  - → [Mini Combat sample](https://github.com/wallstop/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) — See working code
-  - → [[..-Guides-Patterns|Common Patterns]] — Real-world solutions
+  - to [Mini Combat sample](https://github.com/wallstop/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) -- See working code
+  - to [[..-Guides-Patterns|Common Patterns]] -- Real-world solutions

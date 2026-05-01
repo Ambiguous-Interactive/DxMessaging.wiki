@@ -1,6 +1,6 @@
-# Glossary — DxMessaging Terms Explained
+# Glossary -- DxMessaging Terms Explained
 
-[[..-Getting-Started|← Back to Index]] | [[..-Getting-Started-Getting-Started|Getting Started]] | [[..-Getting-Started-Visual-Guide|Visual Guide]]
+[[..-Getting-Started|Back to Index]] | [[..-Getting-Started-Getting-Started|Getting Started]] | [[..-Getting-Started-Visual-Guide|Visual Guide]]
 
 ---
 
@@ -38,7 +38,7 @@ void OnHeal(ref Heal msg) {
 
 A **registration handle** that manages the lifecycle of your message handlers. It automatically enables/disables handlers when your component is active/inactive.
 
-Think of it like a subscription card — when you destroy it, all your subscriptions end automatically.
+Think of it like a subscription card -- when you destroy it, all your subscriptions end automatically.
 
 ### MessageAwareComponent
 
@@ -103,7 +103,7 @@ _ = token.RegisterUntargeted<GameExit>(ShowUI, priority: 10);   // Runs third
 
 A **unique identifier** for a GameObject or Component. Used internally to route messages to the right place.
 
-You rarely use this directly — use the GameObject/Component helpers instead:
+You rarely use this directly -- use the GameObject/Component helpers instead:
 
 ```csharp
 msg.EmitGameObjectTargeted(gameObject); // Helper (use this)
@@ -254,14 +254,14 @@ public class UI : MessageAwareComponent {
 
 ### Learn More
 
-- → [[..-Getting-Started-Visual-Guide|Visual Guide]] — See these concepts visualized
-- → [[..-Getting-Started-Getting-Started|Getting Started]] — Full introduction with examples
-- → [[..-Concepts-Message-Types|Message Types]] — When to use each type
+- to [[..-Getting-Started-Visual-Guide|Visual Guide]] -- See these concepts visualized
+- to [[..-Getting-Started-Getting-Started|Getting Started]] -- Full introduction with examples
+- to [[..-Concepts-Message-Types|Message Types]] -- When to use each type
 
 #### Reference
 
-- → [[Quick-Reference|Quick Reference]] — API cheat sheet
-- → [[Reference|API Reference]] — Complete API documentation
+- to [[Quick-Reference|Quick Reference]] -- API cheat sheet
+- to [[Reference|API Reference]] -- Complete API documentation
 
-- → [Mini Combat sample](https://github.com/wallstop/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) — See concepts in action
-- → [[..-Guides-Patterns|Patterns]] — Real-world usage patterns
+- to [Mini Combat sample](https://github.com/wallstop/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) -- See concepts in action
+- to [[..-Guides-Patterns|Patterns]] -- Real-world usage patterns

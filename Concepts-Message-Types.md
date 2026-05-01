@@ -1,6 +1,6 @@
 # Message Types: When and How to Use
 
-[[..-Getting-Started|← Back to Index]] | [[..-Getting-Started-Getting-Started|Getting Started]] | [[..-Guides-Patterns|Patterns]] | [[..-Getting-Started-Visual-Guide|Visual Guide]]
+[[..-Getting-Started|Back to Index]] | [[..-Getting-Started-Getting-Started|Getting Started]] | [[..-Guides-Patterns|Patterns]] | [[..-Getting-Started-Visual-Guide|Visual Guide]]
 
 ---
 
@@ -20,17 +20,17 @@ flowchart TD
 
     Start --> Q1{Is it a global<br/>announcement?}
 
-    Q1 -->|Yes<br/>e.g., game paused,<br/>settings changed| Untargeted[✅ Use UNTARGETED<br/>Everyone listens]
+    Q1 -->|Yes<br/>e.g., game paused,<br/>settings changed| Untargeted[ Use UNTARGETED<br/>Everyone listens]
 
     Q1 -->|No| Q2{Are you commanding<br/>a specific entity?}
 
-    Q2 -->|Yes<br/>e.g., heal Player,<br/>open Chest #3| Targeted[✅ Use TARGETED<br/>One recipient]
+    Q2 -->|Yes<br/>e.g., heal Player,<br/>open Chest #3| Targeted[ Use TARGETED<br/>One recipient]
 
     Q2 -->|No| Q3{Is an entity announcing<br/>something happened?}
 
-    Q3 -->|Yes<br/>e.g., Enemy died,<br/>Chest opened| Broadcast[✅ Use BROADCAST<br/>Anyone can observe]
+    Q3 -->|Yes<br/>e.g., Enemy died,<br/>Chest opened| Broadcast[ Use BROADCAST<br/>Anyone can observe]
 
-    Q3 -->|No| Rethink[🤔 Rethink your<br/>message design]
+    Q3 -->|No| Rethink[Rethink your<br/>message design]
 
     classDef primary stroke-width:3px
     class Untargeted primary
@@ -46,9 +46,9 @@ flowchart TD
 
 ## Untargeted Messages
 
-- Use for cross‑cutting notifications: settings changed, scene loaded, world regenerated.
+- Use for cross-cutting notifications: settings changed, scene loaded, world regenerated.
 - Any listener can subscribe; no specific sender/recipient required.
-- Define as immutable structs; prefer generic interface for zero‑boxing.
+- Define as immutable structs; prefer generic interface for zero-boxing.
 
 ```csharp
 using DxMessaging.Core.Messages;
@@ -93,7 +93,7 @@ heal.EmitGameObjectTargeted(playerGameObject);
 
 ## Broadcast Messages
 
-- Use for reactionary “facts” about a specific source: TookDamage, PickedUpItem.
+- Use for reactionary "facts" about a specific source: TookDamage, PickedUpItem.
 - Many systems can observe and react independently.
 - Distinct from targeted: the source is the sender; listeners decide if they care.
 
@@ -160,8 +160,8 @@ damage.EmitGameObjectBroadcast(enemy);
 
 ## Listening to everything in a category
 
-- All targeted of a type (any target): `RegisterTargetedWithoutTargeting<T>` or post‑process with `RegisterTargetedWithoutTargetingPostProcessor<T>`.
-- All broadcast of a type (any source): `RegisterBroadcastWithoutSource<T>` or post‑process with `RegisterBroadcastWithoutSourcePostProcessor<T>`.
+- All targeted of a type (any target): `RegisterTargetedWithoutTargeting<T>` or post-process with `RegisterTargetedWithoutTargetingPostProcessor<T>`.
+- All broadcast of a type (any source): `RegisterBroadcastWithoutSource<T>` or post-process with `RegisterBroadcastWithoutSourcePostProcessor<T>`.
 
 ```csharp
 using DxMessaging.Core;
@@ -178,7 +178,7 @@ void OnAnyTookDamage(ref InstanceId source, ref TookDamage m) => Track(source, m
 
 ## Choosing the right type
 
-- Start with Broadcast for “X happened at Y” facts others may observe.
+- Start with Broadcast for "X happened at Y" facts others may observe.
 - Use Targeted when one specific recipient must act.
 - Use Untargeted for global state changes anyone might care about.
 
@@ -190,12 +190,12 @@ void OnAnyTookDamage(ref InstanceId source, ref TookDamage m) => Track(source, m
 - Organize related messages using nested types for better structure.
 - Use internal visibility for implementation-only messages.
 
-## Don’ts
+## Don'ts
 
-- Don’t use Untargeted for per‑entity commands; prefer Targeted.
-- Don’t overload Broadcast for commands; commands need a recipient (Targeted).
+- Don't use Untargeted for per-entity commands; prefer Targeted.
+- Don't overload Broadcast for commands; commands need a recipient (Targeted).
 - Avoid deep inheritance trees; messages should be small, flat data.
-- Don’t emit from temporaries; bind structs to a variable before `Emit*`.
+- Don't emit from temporaries; bind structs to a variable before `Emit*`.
 
 ---
 
@@ -203,16 +203,16 @@ void OnAnyTookDamage(ref InstanceId source, ref TookDamage m) => Track(source, m
 
 ### Prerequisites
 
-- → [[..-Getting-Started-Getting-Started|Getting Started]] — Understand the basics first
-- → [[..-Getting-Started-Visual-Guide|Visual Guide]] — See the 3 types visualized
+- to [[..-Getting-Started-Getting-Started|Getting Started]] -- Understand the basics first
+- to [[..-Getting-Started-Visual-Guide|Visual Guide]] -- See the 3 types visualized
 
 #### Next Steps
 
-- → [[..-Guides-Patterns|Patterns]] — Real-world examples of each type
-- → [[Listening-Patterns|Listening Patterns]] — All the ways to receive messages
-- → [[Interceptors-And-Ordering|Interceptors & Ordering]] — Control message flow
+- to [[..-Guides-Patterns|Patterns]] -- Real-world examples of each type
+- to [[Listening-Patterns|Listening Patterns]] -- All the ways to receive messages
+- to [[Interceptors-And-Ordering|Interceptors & Ordering]] -- Control message flow
 
 ##### Try It
 
-- → [[..-Getting-Started-Quick-Start|Quick Start]] — Working example
-- → [Mini Combat sample](https://github.com/wallstop/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) — See all 3 types in action
+- to [[..-Getting-Started-Quick-Start|Quick Start]] -- Working example
+- to [Mini Combat sample](https://github.com/wallstop/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) -- See all 3 types in action

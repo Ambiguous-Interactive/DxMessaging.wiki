@@ -1,6 +1,6 @@
 # DxMessaging + Zenject
 
-[[Home|← Back to Integrations Overview]]
+[[Home|Back to Integrations Overview]]
 
 ---
 
@@ -235,7 +235,7 @@ public sealed class DxToSignalBridge : IInitializable, IDisposable
         };
         _token = MessageRegistrationToken.Create(handler, _messageBus);
 
-        // Bridge DxMessaging → Zenject Signals
+        // Bridge DxMessaging -> Zenject Signals
         _ = _token.RegisterUntargeted<SceneTransition>(OnSceneTransition);
         _token.Enable();
     }
@@ -328,6 +328,6 @@ public class GameInitializerTests : ZenjectUnitTestFixture
 
 ## Next Steps
 
-- **[[Vcontainer|VContainer Integration]]** — Lightweight alternative to Zenject
-- **[[Reflex|Reflex Integration]]** — Minimal DI framework
-- **[[..-Getting-Started|Back to Documentation Hub]]** — Browse all docs
+- **[[Vcontainer|VContainer Integration]]** -- Lightweight alternative to Zenject
+- **[[Reflex|Reflex Integration]]** -- Minimal DI framework
+- **[[..-Getting-Started|Back to Documentation Hub]]** -- Browse all docs

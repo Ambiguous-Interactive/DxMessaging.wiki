@@ -1,6 +1,6 @@
 # DxMessaging + VContainer
 
-[[Home|← Back to Integrations Overview]]
+[[Home|Back to Integrations Overview]]
 
 ---
 
@@ -11,7 +11,7 @@
 - **Inject `IMessageBus`** in any class with deterministic lifetimes
 - **Create per-scope buses** for scene isolation (perfect for additive scenes)
 - **Use DI for construction** + DxMessaging for events (best of both worlds)
-- **Compatible** — VContainer and DxMessaging can be used together
+- **Compatible** -- VContainer and DxMessaging can be used together
 
 **Why combine DI + Messaging?** Use constructor injection for service dependencies (repositories, managers) and messaging for reactive events (damage taken, item collected), combining both approaches. VContainer's scoped lifetimes support per-scene message buses.
 
@@ -328,6 +328,6 @@ public IEnumerator PlayMode_MessageBusIsolation()
 
 ## Next Steps
 
-- **[[Zenject|Zenject Integration]]** — Full-featured DI with extensive Unity support
-- **[[Reflex|Reflex Integration]]** — Minimal DI framework
-- **[[..-Getting-Started|Back to Documentation Hub]]** — Browse all docs
+- **[[Zenject|Zenject Integration]]** -- Full-featured DI with extensive Unity support
+- **[[Reflex|Reflex Integration]]** -- Minimal DI framework
+- **[[..-Getting-Started|Back to Documentation Hub]]** -- Browse all docs

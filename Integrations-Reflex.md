@@ -1,6 +1,6 @@
 # DxMessaging + Reflex
 
-[[Home|← Back to Integrations Overview]]
+[[Home|Back to Integrations Overview]]
 
 ---
 
@@ -10,8 +10,8 @@
 
 - **Inject `IMessageBus`** in any class with minimal overhead
 - **Use DI for construction** + DxMessaging for events (best of both worlds)
-- **Minimal API surface** — small number of concepts to understand
-- **Compatible** — Reflex and DxMessaging can be used together
+- **Minimal API surface** -- small number of concepts to understand
+- **Compatible** -- Reflex and DxMessaging can be used together
 
 **Why combine DI + Messaging?** Use constructor injection for service dependencies (repositories, managers) and messaging for reactive events (damage taken, item collected), combining both approaches.
 
@@ -312,6 +312,6 @@ public class DamageServiceTests
 
 ## Next Steps
 
-- **[[Zenject|Zenject Integration]]** — Full-featured DI with extensive Unity support
-- **[[Vcontainer|VContainer Integration]]** — Lightweight alternative with scoped lifetimes
-- **[[..-Getting-Started|Back to Documentation Hub]]** — Browse all docs
+- **[[Zenject|Zenject Integration]]** -- Full-featured DI with extensive Unity support
+- **[[Vcontainer|VContainer Integration]]** -- Lightweight alternative with scoped lifetimes
+- **[[..-Getting-Started|Back to Documentation Hub]]** -- Browse all docs
