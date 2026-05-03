@@ -10,7 +10,7 @@ you fix it.
 
 This guide covers when warnings appear, what the Inspector HelpBox looks
 like, the three actions it offers, the Project Settings panel, and the
-manual rescan menu. For the comprehensive reference -- every diagnostic id,
+manual rescan menu. For the full reference -- every diagnostic id,
 exact detection policy, suppression precedence, and Unity 2021 setup
 notes -- see [[..-Reference-Analyzers|Roslyn Analyzers & Diagnostics]].
 
@@ -273,9 +273,9 @@ Each suppression emits an audit-only [[..-Reference-Analyzers#dxmsg008-opt-out-m
 
 ## Related
 
-- [[..-Reference-Analyzers|Roslyn Analyzers & Diagnostics]] -- the
-  comprehensive reference for every diagnostic id, the
-  suppression-precedence ordering, and the Unity 2021 setup notes.
+- [[..-Reference-Analyzers|Roslyn Analyzers & Diagnostics]] -- every
+  diagnostic id, the suppression-precedence ordering, and the Unity 2021
+  setup notes.
 - [[Unity-Integration|Unity Integration]] -- the inheritance contract
   the analyzer enforces and the recommended `MessageAwareComponent`
   patterns.

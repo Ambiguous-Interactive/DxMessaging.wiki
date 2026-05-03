@@ -250,6 +250,8 @@ public class Player : MessageAwareComponent {
 - Deactivates in `OnDisable()`
 - Cleans up in `OnDestroy()`
 
+> **Important**: If you override `Awake`, `OnEnable`, `OnDisable`, `OnDestroy`, or `RegisterMessageHandlers` on a `MessageAwareComponent`, call `base.X()` first or your handlers stop working silently. See the [[..-Reference-Analyzers#dxmsg006-missing-base-call|analyzer reference]].
+
 ### Step 3: Send It
 
 ```csharp
@@ -592,12 +594,12 @@ If you checked all these, you are following best practices.
 
 ## Next Steps
 
-Ready to dive deeper?
+Ready for more?
 
 1. **[[..-Concepts-Mental-Model|Mental Model]]** - Understand the philosophy
 1. **[[Getting-Started|Getting Started Guide]]** - Full guide with more details
 1. **[[..-Guides-Patterns|Common Patterns]]** - Real-world examples
-1. **[[..-Concepts-Message-Types|Message Types]]** - Deep dive into when to use what
+1. **[[..-Concepts-Message-Types|Message Types]]** - When to pick Untargeted, Targeted, or Broadcast
 1. **[[..-Guides-Diagnostics|Diagnostics]]** - Master the Inspector tools
 
 ---

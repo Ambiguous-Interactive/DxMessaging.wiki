@@ -404,5 +404,5 @@ public class DynamicComponentManager
 - **[[Message-Bus-Providers|Message Bus Providers]]** -- ScriptableObject-based provider system for design-time configuration
 - **[[Registration-Builders|Registration Builders]]** -- Fluent API for building message registrations with priority and lifecycle control
 - **[[..-Integrations|DI Integration Guides]]** -- Zenject, VContainer, and Reflex integration patterns
-- **[[..-Guides-Testing|Testing Guide]]** -- Comprehensive testing patterns with DxMessaging
+- **[[..-Guides-Testing|Testing Guide]]** -- Patterns for unit-testing handlers, isolating per-test buses, and asserting on emission history
 - **[[..-Getting-Started|Back to Documentation Hub]]** -- Browse all docs

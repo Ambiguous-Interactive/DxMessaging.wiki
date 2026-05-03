@@ -463,6 +463,6 @@ public class AchievementTracker : MessageAwareComponent
 
 - **[[..-Reference-Quick-Reference|Quick Reference]]** -- API cheat sheet for all emit methods
 - **[[..-Concepts-Message-Types|Message Types]]** -- Understand Untargeted, Targeted, and Broadcast messages
-- **[[..-Concepts-Targeting-And-Context|Targeting & Context]]** -- Deep dive into GameObject vs Component
+- **[[..-Concepts-Targeting-And-Context|Targeting & Context]]** -- GameObject vs Component as message context
 - **[[String-Messages|String Messages]]** -- More about string message helpers
 - **[[..-Guides-Diagnostics|Diagnostics]]** -- Debugging tools and Inspector integration

@@ -12,7 +12,7 @@ This section explains the core concepts behind DxMessaging. **Concepts** are the
 
 ## Core Concepts
 
-- **[[Message-Types|Message Types]]** -- Deep dive into Untargeted, Targeted, and Broadcast messages with code examples and decision guides.
+- **[[Message-Types|Message Types]]** -- The three categories (Untargeted, Targeted, Broadcast) with code examples and decision guides.
 
 - **[[Targeting-And-Context|Targeting and Context]]** -- How DxMessaging uses GameObjects and Components as message context, and the role of `InstanceId`.
 
