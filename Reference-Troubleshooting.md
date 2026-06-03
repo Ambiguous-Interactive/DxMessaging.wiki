@@ -74,5 +74,5 @@ Diagnostics overhead
   - to [[..-Concepts-Listening-Patterns|Listening Patterns]] -- Verify you're listening correctly
   - to [[..-Concepts-Message-Types|Message Types]] -- Ensure you're using the right type
 - **Examples**
-  - to [Mini Combat sample](https://github.com/wallstop/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) -- See working code
+  - to [Mini Combat sample](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) -- See working code
   - to [[..-Guides-Patterns|Common Patterns]] -- Real-world solutions

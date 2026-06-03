@@ -1,6 +1,6 @@
 # DxMessaging Patterns: Real-World Solutions
 
-[[..-Getting-Started|Back to Index]] | [[..-Getting-Started-Getting-Started|Getting Started]] | [[..-Concepts-Message-Types|Message Types]] | [Samples](https://github.com/wallstop/DxMessaging/tree/master/Samples~)
+[[..-Getting-Started|Back to Index]] | [[..-Getting-Started-Getting-Started|Getting Started]] | [[..-Concepts-Message-Types|Message Types]] | [Samples](https://github.com/Ambiguous-Interactive/DxMessaging/tree/master/Samples~)
 
 ---
 
@@ -1064,8 +1064,8 @@ For SOA variables:
 
 ### Try Real Examples
 
-- to [Mini Combat sample](https://github.com/wallstop/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) -- Working combat example
-- to [UI Buttons + Inspector sample](https://github.com/wallstop/DxMessaging/blob/master/Samples~/UI%20Buttons%20%2B%20Inspector/README.md) -- Interactive diagnostics
+- to [Mini Combat sample](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) -- Working combat example
+- to [UI Buttons + Inspector sample](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/UI%20Buttons%20%2B%20Inspector/README.md) -- Interactive diagnostics
 - to [[..-Examples-End-To-End|End-to-End Example]] -- Complete feature walkthrough
 
 ### Deep Dives

@@ -298,5 +298,5 @@ public class UI : MessageAwareComponent {
 - to [[Quick-Reference|Quick Reference]] -- API cheat sheet
 - to [[Reference|API Reference]] -- Complete API documentation
 
-- to [Mini Combat sample](https://github.com/wallstop/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) -- See concepts in action
+- to [Mini Combat sample](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) -- See concepts in action
 - to [[..-Guides-Patterns|Patterns]] -- Real-world usage patterns

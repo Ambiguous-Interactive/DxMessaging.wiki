@@ -7,7 +7,7 @@ description: High-performance type-safe messaging library for Unity
 
 **DxMessaging** is a high-performance, type-safe messaging library for Unity that provides a clean, decoupled communication pattern between game components.
 
-**[[Getting-Started|Get Started]]** | [View on GitHub](https://github.com/wallstop/DxMessaging)
+**[[Getting-Started|Get Started]]** | [View on GitHub](https://github.com/Ambiguous-Interactive/DxMessaging)
 
 ## Why DxMessaging?
 
@@ -36,7 +36,7 @@ openupm add com.wallstop-studios.dxmessaging
 #### Or via Git URL
 
 ```text
-https://github.com/wallstop/DxMessaging.git
+https://github.com/Ambiguous-Interactive/DxMessaging.git
 ```
 
 See the [[Getting-Started-Install|Install Guide]] for all options including NPM scoped registries and local tarballs.

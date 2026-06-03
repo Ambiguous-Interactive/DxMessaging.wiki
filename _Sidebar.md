@@ -54,5 +54,5 @@
 ---
 
 **Links**
-- [📦 GitHub](https://github.com/wallstop/DxMessaging)
-- [📖 Documentation](https://wallstop.github.io/DxMessaging/)
+- [📦 GitHub](https://github.com/Ambiguous-Interactive/DxMessaging)
+- [📖 Documentation](https://ambiguous-interactive.github.io/DxMessaging/)
