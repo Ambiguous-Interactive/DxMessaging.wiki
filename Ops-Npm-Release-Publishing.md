@@ -102,8 +102,8 @@ The release workflow creates:
 - npm package version published with provenance
 - the `asset-store-submission` workflow artifact (the `.unitypackage`, the
   `.tgz`, checksums, and `SUBMISSION-CHECKLIST.md`) staged for the manual
-  Unity Asset Store upload; see
-  [[.-Unity-Asset-Store-Upm|Unity Asset Store UPM]]
+  Unity Asset Store upload; the release-time procedure is the
+  [[..-Runbooks-Asset-Store-Publishing|Asset Store Publishing runbook]]
 
 The npm publish always runs before the GitHub Release update. The
 `.unitypackage` is a required asset, so a failed export blocks the entire
