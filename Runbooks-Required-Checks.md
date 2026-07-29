@@ -412,4 +412,4 @@ After applying the ruleset:
 
 - [[..-Ops-Ci-And-Github-Settings|CI and GitHub Settings]]
 - [[Perf-Numbers-Auto-Commit|Perf-Numbers Auto-Commit]]
-- [Unity Version Single Source of Truth](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/.llm/skills/github-actions/unity-version-single-source.md)
+- [Unity Version Single Source of Truth](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/.llm/skills/unity-editor-ci/references/unity-version-single-source.md)
