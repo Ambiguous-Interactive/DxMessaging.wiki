@@ -13,10 +13,12 @@ hide:
   your first message.
 - [[Concepts-Mental-Model|Mental Model]] - Choose between untargeted,
   targeted, and broadcast messages.
-- [[Guides-Inspector-Overlay|Inspector Tools]] - Use diagnostics and
-  base-call warnings inside Unity.
-- [[Guides-Diagnostics|Message Monitor]] - Inspect emissions, trace paths, and
-  registration topology.
+- [[Guides-Diagnostics#message-monitor|Message Monitor]] - Inspect emissions,
+  filters, contexts, and captured call sites.
+- [[Guides-Diagnostics#flow-graph|Flow Graph]] - Inspect loaded-scene
+  `MessagingComponent` routes and delivery evidence.
+- [[Guides-Inspector-Overlay|Inspector Tools]] - Catch base-call mistakes and
+  inspect component-local diagnostics.
 - [[Architecture-Performance|Performance]] - Read the current published
   benchmark tables.
 
@@ -53,7 +55,7 @@ See the [[Getting-Started-Install|Install Guide]] for scoped registry, Git URL, 
   </section>
   <section>
     <h3>High performance</h3>
-    <p>Struct messages and by-ref handlers keep steady-state dispatch at zero allocation. Type-indexed routing stays O(1), with published results around 10 ns per handler.</p>
+    <p>Struct messages and by-ref handlers keep steady-state dispatch at zero allocation. Type-indexed routing stays O(1); see the current CI table for measured scenario costs.</p>
   </section>
 </div>
 
