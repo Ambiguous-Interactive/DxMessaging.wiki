@@ -1,6 +1,6 @@
 # Glossary -- DxMessaging Terms Explained
 
-[[..-Getting-Started|Back to Index]] | [[..-Getting-Started-Getting-Started|Getting Started]] | [[..-Getting-Started-Visual-Guide|Visual Guide]]
+[[Getting-Started|Back to Index]] | [[Getting-Started-Getting-Started|Getting Started]] | [[Getting-Started-Visual-Guide|Visual Guide]]
 
 ---
 
@@ -169,9 +169,9 @@ _ = Token.RegisterGlobalAcceptAll(
 
 A **debug feature** that tracks emission history, registrations, routes, and
 handler statistics. Enable it in the Editor, inspect emissions in
-[[..-Guides-Diagnostics#message-monitor|Message Monitor]], and inspect
+[[Guides-Diagnostics#message-monitor|Message Monitor]], and inspect
 loaded-scene `MessagingComponent` topology in
-[[..-Guides-Diagnostics#flow-graph|Flow Graph]]. Direct bus/token registrations
+[[Guides-Diagnostics#flow-graph|Flow Graph]]. Direct bus/token registrations
 outside those components require logs or counters. Disable diagnostics in
 release builds when runtime diagnostics are not required.
 
@@ -307,14 +307,14 @@ public class UI : MessageAwareComponent {
 
 ### Learn More
 
-- to [[..-Getting-Started-Visual-Guide|Visual Guide]] -- See these concepts visualized
-- to [[..-Getting-Started-Getting-Started|Getting Started]] -- Full introduction with examples
-- to [[..-Concepts-Message-Types|Message Types]] -- When to use each type
+- to [[Getting-Started-Visual-Guide|Visual Guide]] -- See these concepts visualized
+- to [[Getting-Started-Getting-Started|Getting Started]] -- Full introduction with examples
+- to [[Concepts-Message-Types|Message Types]] -- When to use each type
 
 #### Reference
 
-- to [[Quick-Reference|Quick Reference]] -- API cheat sheet
-- to [[Reference|API Reference]] -- Complete API documentation
+- to [[Reference-Quick-Reference|Quick Reference]] -- API cheat sheet
+- to [[Reference-Reference|API Reference]] -- Complete API documentation
 
 - to [Mini Combat sample](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) -- See concepts in action
-- to [[..-Guides-Patterns|Patterns]] -- Real-world usage patterns
+- to [[Guides-Patterns|Patterns]] -- Real-world usage patterns

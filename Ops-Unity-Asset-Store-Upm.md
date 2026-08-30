@@ -145,14 +145,14 @@ undocumented internal Editor APIs that can break without warning. The pipeline
 therefore stops at staging; the upload below is manual. The release-time
 procedure -- and the full automation determination with its re-evaluation
 trigger -- lives in the
-[[..-Runbooks-Asset-Store-Publishing|Asset Store Publishing runbook]].
+[[Runbooks-Asset-Store-Publishing|Asset Store Publishing runbook]].
 
 ## Submission Path
 
 The per-release classic `.unitypackage` upload procedure -- download the staged
 `asset-store-submission` artifact, drive the in-Editor uploader, fill the
 metadata, and submit for review -- lives in the
-[[..-Runbooks-Asset-Store-Publishing|Asset Store Publishing runbook]]. This
+[[Runbooks-Asset-Store-Publishing|Asset Store Publishing runbook]]. This
 page stays focused on the account-onboarding context and the conditional UPM
 variant below.
 

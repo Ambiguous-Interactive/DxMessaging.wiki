@@ -88,7 +88,7 @@ For ZIP downloads, extract the repository contents into
 
 ## Minimum Requirements
 
-- Unity 2021.3+ (LTS recommended). See [[..-Reference-Compatibility|Compatibility]] for Unity x Render Pipeline support (Built-In, URP, HDRP).
+- Unity 2021.3+ (LTS recommended). See [[Reference-Compatibility|Compatibility]] for Unity x Render Pipeline support (Built-In, URP, HDRP).
 
 ## Source Generators and Assembly Definitions
 
@@ -109,4 +109,4 @@ player builds.
 
 - In your project, create a GameObject and add `MessagingComponent` to start sending/receiving.
 - Optional: enable diagnostics in Editor from the MessagingComponent inspector to see live emissions.
-- Jump to [[Quick-Start|Quick Start]]
+- Jump to [[Getting-Started-Quick-Start|Quick Start]]

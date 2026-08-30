@@ -4,7 +4,7 @@ This runbook is the release-time procedure for shipping a tagged
 `com.wallstop-studios.dxmessaging` release to the Unity Asset Store. It assumes
 the publisher account is already onboarded; for account setup, package-content
 rules, and the UPM-vs-classic submission choice, see
-[[..-Ops-Unity-Asset-Store-Upm|Unity Asset Store UPM]].
+[[Ops-Unity-Asset-Store-Upm|Unity Asset Store UPM]].
 
 The Asset Store upload is **manual by design**: Unity now provides official
 Editor tools for both classic and UPM submissions, but neither tool documents a
@@ -50,7 +50,7 @@ driven interactively through the Unity Editor by a signed-in publisher. Evidence
    without warning" and recommends a throwaway Unity account because it is
    unofficial. Wiring any of them into CI is exactly the unsanctioned-endpoint
    failure mode this project refuses (see
-   [[..-Ops-Unity-Asset-Store-Upm|Unity Asset Store UPM]] "Failure Modes").
+   [[Ops-Unity-Asset-Store-Upm|Unity Asset Store UPM]] "Failure Modes").
 
 **Decision (accepted by the maintainer):** auto-publish was approved _only if_ a
 sanctioned non-interactive path exists. Because none does, the project does
@@ -226,9 +226,9 @@ with the manual steps kept as the fallback.
 
 ## See also
 
-- [[..-Ops-Unity-Asset-Store-Upm|Unity Asset Store UPM]] -- publisher account
+- [[Ops-Unity-Asset-Store-Upm|Unity Asset Store UPM]] -- publisher account
   onboarding, package-content rules, and the conditional UPM submission flow.
-- [[..-Ops-Release-Operations|Release Operations]] -- the full tagged-release
+- [[Ops-Release-Operations|Release Operations]] -- the full tagged-release
   pipeline this runbook plugs into.
-- [[..-Ops-Npm-Release-Publishing|npm Release Publishing]] -- the npm/OpenUPM
+- [[Ops-Npm-Release-Publishing|npm Release Publishing]] -- the npm/OpenUPM
   half of a release.

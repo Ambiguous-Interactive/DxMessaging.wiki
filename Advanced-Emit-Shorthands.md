@@ -203,7 +203,7 @@ void OnAnyDamage(in InstanceId source, in TookDamage msg)
 
 ---
 
-##### For the full deep dive on GameObject vs Component targeting and global observers, see [[..-Concepts-Targeting-And-Context|Targeting & Context]]
+##### For the full deep dive on GameObject vs Component targeting and global observers, see [[Concepts-Targeting-And-Context|Targeting & Context]]
 
 ---
 
@@ -290,7 +290,7 @@ DxMessaging includes three built-in string message types for rapid prototyping:
 - Performance-critical paths
 - Public APIs
 
-See [[String-Messages|String Messages]] for more details.
+See [[Advanced-String-Messages|String Messages]] for more details.
 
 ## Advanced: Optional Bus Parameter
 
@@ -361,7 +361,7 @@ public class DebugListener : MessagingComponent
 }
 ```
 
-See [[..-Guides-Diagnostics|Diagnostics]] for more debugging tools.
+See [[Guides-Diagnostics|Diagnostics]] for more debugging tools.
 
 ## Comparison: Shorthands vs Explicit Helpers
 
@@ -462,8 +462,8 @@ public class AchievementTracker : MessageAwareComponent
 
 ## See Also
 
-- **[[..-Reference-Quick-Reference|Quick Reference]]** -- API cheat sheet for all emit methods
-- **[[..-Concepts-Message-Types|Message Types]]** -- Understand Untargeted, Targeted, and Broadcast messages
-- **[[..-Concepts-Targeting-And-Context|Targeting & Context]]** -- GameObject vs Component as message context
-- **[[String-Messages|String Messages]]** -- More about string message helpers
-- **[[..-Guides-Diagnostics|Diagnostics]]** -- Debugging tools and Inspector integration
+- **[[Reference-Quick-Reference|Quick Reference]]** -- API cheat sheet for all emit methods
+- **[[Concepts-Message-Types|Message Types]]** -- Understand Untargeted, Targeted, and Broadcast messages
+- **[[Concepts-Targeting-And-Context|Targeting & Context]]** -- GameObject vs Component as message context
+- **[[Advanced-String-Messages|String Messages]]** -- More about string message helpers
+- **[[Guides-Diagnostics|Diagnostics]]** -- Debugging tools and Inspector integration

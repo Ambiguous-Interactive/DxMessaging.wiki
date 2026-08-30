@@ -6,7 +6,7 @@ It records which checks are safe to require today, which remediated workflows
 must be verified before they can be required, how to apply the ruleset, and how
 to keep the required set from silently breaking.
 
-The brief branch-protection checklist in [[..-Ops-Ci-And-Github-Settings#branch-and-tag-protection|CI and GitHub Settings]]
+The brief branch-protection checklist in [[Ops-Ci-And-Github-Settings#branch-and-tag-protection|CI and GitHub Settings]]
 points here for the detail.
 
 ## The one rule that governs everything
@@ -447,6 +447,6 @@ After applying the ruleset:
 
 ## See Also
 
-- [[..-Ops-Ci-And-Github-Settings|CI and GitHub Settings]]
-- [[Perf-Numbers-Auto-Commit|Perf-Numbers Auto-Commit]]
+- [[Ops-Ci-And-Github-Settings|CI and GitHub Settings]]
+- [[Runbooks-Perf-Numbers-Auto-Commit|Perf-Numbers Auto-Commit]]
 - [Unity Version Single Source of Truth](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/.llm/skills/unity-editor-ci/references/unity-version-single-source.md)

@@ -1,6 +1,6 @@
 # Getting Started with DxMessaging
 
-[[Home|Back to Index]] | [[Visual-Guide|Visual Guide]] | [[Quick-Start|Quick Start]] | [[..-Reference-Faq|FAQ]]
+[[Getting-Started|Back to Index]] | [[Getting-Started-Visual-Guide|Visual Guide]] | [[Getting-Started-Quick-Start|Quick Start]] | [[Reference-Faq|FAQ]]
 
 ---
 
@@ -119,9 +119,9 @@ player, enemy, or breakable prop, and the receiver does not know which hazard se
 
 > **Important**
 >
-> If you override `Awake`, `OnEnable`, `OnDisable`, `OnDestroy`, or `RegisterMessageHandlers` on a `MessageAwareComponent`, your override **must** call the matching base method first. Forgetting any of them silently breaks message dispatch on the component -- no errors, no compile failure, just dead handlers. The Roslyn analyzer raises DXMSG006 and the [[..-Guides-Inspector-Overlay|Inspector overlay]] shows a HelpBox once the code is on disk.
+> If you override `Awake`, `OnEnable`, `OnDisable`, `OnDestroy`, or `RegisterMessageHandlers` on a `MessageAwareComponent`, your override **must** call the matching base method first. Forgetting any of them silently breaks message dispatch on the component -- no errors, no compile failure, just dead handlers. The Roslyn analyzer raises DXMSG006 and the [[Guides-Inspector-Overlay|Inspector overlay]] shows a HelpBox once the code is on disk.
 
-For the full table of guarded methods and the exact failure mode for each, see [[Quick-Start#important-inheritance-and-base-calls|Inheritance and base calls]] in the quickstart and [[..-Reference-Analyzers#dxmsg006-missing-base-call|DXMSG006 in the analyzer reference]].
+For the full table of guarded methods and the exact failure mode for each, see [[Getting-Started-Quick-Start#important-inheritance-and-base-calls|Inheritance and base calls]] in the quickstart and [[Reference-Analyzers#dxmsg006-missing-base-call|DXMSG006 in the analyzer reference]].
 
 ## Message Types
 
@@ -154,7 +154,7 @@ public struct Heal { public int amount; }
 public struct EnemyDied { public string enemyName; }
 ```
 
-**Need more detail?** See the [[Visual-Guide|Visual Guide]] for additional explanations, or [[..-Concepts-Message-Types|Message Types]] for technical details.
+**Need more detail?** See the [[Getting-Started-Visual-Guide|Visual Guide]] for additional explanations, or [[Concepts-Message-Types|Message Types]] for technical details.
 
 ## Common Patterns
 
@@ -166,7 +166,7 @@ public struct EnemyDied { public string enemyName; }
 - **Input handling** - Decouple input system from player controller
 - **Analytics** - Track all events without polluting gameplay code
 
-**Want code examples?** See [[..-Guides-Patterns|Patterns]] for example patterns and [[..-Concepts-Listening-Patterns|Listening Patterns]] for additional techniques.
+**Want code examples?** See [[Guides-Patterns|Patterns]] for example patterns and [[Concepts-Listening-Patterns|Listening Patterns]] for additional techniques.
 
 ## Troubleshooting
 
@@ -195,15 +195,15 @@ Checklist:
 - See the decision tree in [Message Types](#message-types) above
 - When in doubt, start with `Broadcast` - it's the most flexible
 
-**Still stuck?** See [[..-Reference-Troubleshooting|Troubleshooting]] for the complete guide or [[..-Reference-Faq|FAQ]] for common questions.
+**Still stuck?** See [[Reference-Troubleshooting|Troubleshooting]] for the complete guide or [[Reference-Faq|FAQ]] for common questions.
 
 ## Next Steps
 
-- [[..-Concepts-Mental-Model|Mental Model]] - Understand the philosophy behind DxMessaging
-- [[Visual-Guide|Visual Guide]]
-- [[..-Reference-Quick-Reference|Quick Reference]]
-- [[..-Guides-Diagnostics|Diagnostics]]
-- [[..-Concepts-Interceptors-And-Ordering|Interceptors and Ordering]]
+- [[Concepts-Mental-Model|Mental Model]] - Understand the philosophy behind DxMessaging
+- [[Getting-Started-Visual-Guide|Visual Guide]]
+- [[Reference-Quick-Reference|Quick Reference]]
+- [[Guides-Diagnostics|Diagnostics]]
+- [[Concepts-Interceptors-And-Ordering|Interceptors and Ordering]]
 
 ## Quick Reference
 

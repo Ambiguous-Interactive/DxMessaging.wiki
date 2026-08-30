@@ -289,7 +289,7 @@ Protect the default branch and release tags:
 1. Require pull requests for `master` and `main` if both are active.
 1. Require status checks. A required check must report on every pull request
    shape, or auto-merge hangs waiting for an absent check. Use only checks that
-   the [[..-Runbooks-Required-Checks|Required Status Checks runbook]] lists as
+   the [[Runbooks-Required-Checks|Required Status Checks runbook]] lists as
    applied or remediated. The live aggregate set is `CI Success`,
    `Unity CI Success`, and `Devcontainer CI Success`; verify new required checks
    on real PRs before adding them to the ruleset.

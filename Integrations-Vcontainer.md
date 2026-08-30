@@ -1,6 +1,6 @@
 # DxMessaging + VContainer
 
-[[Home|Back to Integrations Overview]]
+[[Integrations|Back to Integrations Overview]]
 
 ---
 
@@ -331,6 +331,6 @@ public IEnumerator PlayMode_MessageBusIsolation()
 
 ## Next Steps
 
-- **[[Zenject|Zenject Integration]]** -- Full-featured DI with extensive Unity support
-- **[[Reflex|Reflex Integration]]** -- Minimal DI framework
-- **[[..-Getting-Started|Back to Documentation Hub]]** -- Browse all docs
+- **[[Integrations-Zenject|Zenject Integration]]** -- Full-featured DI with extensive Unity support
+- **[[Integrations-Reflex|Reflex Integration]]** -- Minimal DI framework
+- **[[Getting-Started|Back to Documentation Hub]]** -- Browse all docs

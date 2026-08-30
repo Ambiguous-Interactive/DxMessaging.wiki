@@ -79,7 +79,7 @@ project-wide defaults without writing bootstrap code:
 
 The ignore list for base-call warnings still lives on
 `Assets/Editor/DxMessagingSettings.asset`. See the
-[[Inspector-Overlay#project-settings-panel|Inspector Overlay & Base-Call Warnings]]
+[[Guides-Inspector-Overlay#project-settings-panel|Inspector Overlay & Base-Call Warnings]]
 guide for the field-by-field Inspector behavior.
 
 ## Editor Tools
@@ -715,12 +715,12 @@ occupied routing state. Use Message Monitor or Flow Graph to find the owners
 before deciding that the increase is a leak.
 
 For the full reclamation model, tuning recommendations, and worked examples,
-see the [[Memory-Reclamation|Memory Reclamation guide]].
+see the [[Guides-Memory-Reclamation|Memory Reclamation guide]].
 
 ## Related
 
-- [[..-Concepts-Listening-Patterns|Listening Patterns]]
-- [[Inspector-Overlay|Inspector Overlay & Base-Call Warnings]]
-- [[Memory-Reclamation|Memory Reclamation]]
-- [[..-Reference-Runtime-Settings|Runtime Settings Reference]]
-- [[..-Reference-Troubleshooting|Troubleshooting]]
+- [[Concepts-Listening-Patterns|Listening Patterns]]
+- [[Guides-Inspector-Overlay|Inspector Overlay & Base-Call Warnings]]
+- [[Guides-Memory-Reclamation|Memory Reclamation]]
+- [[Reference-Runtime-Settings|Runtime Settings Reference]]
+- [[Reference-Troubleshooting|Troubleshooting]]

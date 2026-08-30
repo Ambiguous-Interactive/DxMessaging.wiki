@@ -12,7 +12,7 @@ This guide covers when warnings appear, what the Inspector warning surfaces
 look like, the three actions they offer, the Project Settings panel, and the
 manual rescan menu. For the full reference -- every diagnostic id,
 exact detection policy, suppression precedence, and Unity 2021 setup
-notes -- see [[..-Reference-Analyzers|Roslyn Analyzers & Diagnostics]].
+notes -- see [[Reference-Analyzers|Roslyn Analyzers & Diagnostics]].
 
 The current diagnostic catalog starts at `DXMSG002`; no `DXMSG001` is assigned.
 `DXMSG002` through `DXMSG005` are compiler and source-generator diagnostics, so
@@ -49,16 +49,16 @@ Choose exactly one of `DxBroadcastMessage`, `DxTargetedMessage`, or
 
 `DXMSG003` and `DXMSG004` intentionally point at the same declaration. Add
 `partial` to every containing type to resolve both diagnostics. See the
-[[..-Reference-Analyzers#dxmsg003-containing-type-must-be-partial-for-nested-generation|analyzer reference]]
+[[Reference-Analyzers#dxmsg003-containing-type-must-be-partial-for-nested-generation|analyzer reference]]
 for complete fixes and edge cases.
 
 ## When a Warning Appears
 
 Whenever your code triggers one of the base-call diagnostics
-([[..-Reference-Analyzers#dxmsg006-missing-base-call|DXMSG006]],
-[[..-Reference-Analyzers#dxmsg007-new-hides-unity-method|DXMSG007]],
-[[..-Reference-Analyzers#dxmsg009-implicit-hide-and-missing-modifier|DXMSG009]],
-or [[..-Reference-Analyzers#dxmsg010-broken-transitive-base-call-chain|DXMSG010]]),
+([[Reference-Analyzers#dxmsg006-missing-base-call|DXMSG006]],
+[[Reference-Analyzers#dxmsg007-new-hides-unity-method|DXMSG007]],
+[[Reference-Analyzers#dxmsg009-implicit-hide-and-missing-modifier|DXMSG009]],
+or [[Reference-Analyzers#dxmsg010-broken-transitive-base-call-chain|DXMSG010]]),
 two things happen in parallel:
 
 1. **At compile time**, the Roslyn analyzer (`WallstopStudios.DxMessaging.Analyzer.dll`,
@@ -80,7 +80,7 @@ wiring a prefab.
 > `dotnet_diagnostic.DXMSG006.severity = error` to your `.editorconfig` to
 > upgrade missing base calls into a build break, or `severity = none` to
 > silence one project-wide. See
-> [[..-Reference-Analyzers#suppression-precedence|Suppression precedence]]
+> [[Reference-Analyzers#suppression-precedence|Suppression precedence]]
 > for the full ordering.
 
 ## The Warning Surfaces
@@ -204,7 +204,7 @@ the action row collapses to a single button:
 > `[DxMessaging.Core.Attributes.DxIgnoreMissingBaseCall]` attribute suppresses
 > the analyzer at the class or method level and is checked **before** the
 > project ignore list. See the
-> [[..-Reference-Analyzers#suppression-precedence|suppression precedence ordering]]
+> [[Reference-Analyzers#suppression-precedence|suppression precedence ordering]]
 > for the full priority. Use either suppression path only when the silencing is
 > intentional (for example, a deliberate adapter that should not participate
 > in messaging), and document the reason for your team.
@@ -234,7 +234,7 @@ The header summarizes the same thing: `Listening | 3 registrations` when the
 token is enabled, `Disabled | 3 registrations` when it is not. A disabled token
 is the usual explanation for a handler that stopped firing, because
 `MessageAwareComponent.OnDisable` disables the token by default. See
-[[Unity-Integration|`MessageRegistrationTiedToEnableStatus`]] for how to change
+[[Guides-Unity-Integration|`MessageRegistrationTiedToEnableStatus`]] for how to change
 that.
 
 Registrations are created in `Awake`, so an inspector in Edit mode shows an empty
@@ -267,7 +267,7 @@ split into three sections:
 
 - **Diagnostics Targets** -- flags-enum field (`Off`, `Editor`,
   `Runtime`, `All`) controlling where global diagnostics are enabled.
-  See [[Diagnostics]] for what this toggle activates.
+  See [[Guides-Diagnostics|Diagnostics]] for what this toggle activates.
 - **Capture Emission Stack Traces** -- enables call-site stack capture for
   diagnostic emission records. Leave it off until you need call-site evidence;
   it adds work and allocations to each recorded emission.
@@ -309,7 +309,7 @@ via `csc.rsp`'s `-additionalfile:` switch.
 
 For the field-by-field semantics -- including the ScriptableObject
 behaviour around `OnValidate` regenerating the sidecar -- see
-[[..-Reference-Analyzers#inspector-integration|Inspector integration]]
+[[Reference-Analyzers#inspector-integration|Inspector integration]]
 in the analyzer reference.
 
 ## Tools > Wallstop Studios > DxMessaging > Rescan Base-Call Warnings
@@ -392,7 +392,7 @@ That is the entire loop: warning > fix > silence.
 
 ### When the fix is intentional
 
-If your override genuinely needs to skip the base implementation, or your fix delegates the base call into a helper method (a known false positive of the textual matcher -- see [[..-Reference-Analyzers#detection-policy-good-faith-textual-match|Detection policy (good-faith textual match)]]), suppress the analyzer at the class or method level with `[DxIgnoreMissingBaseCall]`:
+If your override genuinely needs to skip the base implementation, or your fix delegates the base call into a helper method (a known false positive of the textual matcher -- see [[Reference-Analyzers#detection-policy-good-faith-textual-match|Detection policy (good-faith textual match)]]), suppress the analyzer at the class or method level with `[DxIgnoreMissingBaseCall]`:
 
 ```csharp
 using DxMessaging.Core.Attributes;
@@ -406,18 +406,18 @@ public sealed class FlashyComponent : MessageAwareComponent
 }
 ```
 
-Each suppression emits an audit-only [[..-Reference-Analyzers#dxmsg008-opt-out-marker|`DXMSG008`]] so the opt-out shows up in your build report.
+Each suppression emits an audit-only [[Reference-Analyzers#dxmsg008-opt-out-marker|`DXMSG008`]] so the opt-out shows up in your build report.
 
 ## Related
 
-- [[..-Reference-Analyzers|Roslyn Analyzers & Diagnostics]] -- every
+- [[Reference-Analyzers|Roslyn Analyzers & Diagnostics]] -- every
   diagnostic id, the suppression-precedence ordering, and the Unity 2021
   setup notes.
-- [[Unity-Integration|Unity Integration]] -- the inheritance contract
+- [[Guides-Unity-Integration|Unity Integration]] -- the inheritance contract
   the analyzer enforces and the recommended `MessageAwareComponent`
   patterns.
-- [[Diagnostics]] -- diagnostics targets, registration
+- [[Guides-Diagnostics|Diagnostics]] -- diagnostics targets, registration
   logging, and emission history.
-- [[..-Reference-Troubleshooting|Troubleshooting]] -- runtime symptoms
+- [[Reference-Troubleshooting|Troubleshooting]] -- runtime symptoms
   ("my handler never fires") and how they map back to base-call
   mistakes.

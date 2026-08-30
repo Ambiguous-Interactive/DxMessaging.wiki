@@ -11,7 +11,7 @@ capture, the regression smoke gate, and how to add or bump a comparison library,
 see the
 [Perf Benchmark Methodology runbook](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/docs/runbooks/perf-benchmark-methodology.md).
 
-See also: [[.-Design-And-Architecture#performance-optimizations|Performance optimizations]]
+See also: [[Architecture-Design-And-Architecture#performance-optimizations|Performance optimizations]]
 for design details.
 
 Untargeted emissions with no interceptors, global accept-all handlers, or post-processors reuse
@@ -158,7 +158,7 @@ Each library implements only the scenarios it idiomatically supports;
 unsupported cells render `N/A`. The comparison suite source lives in
 [`Tests/Runtime/Comparisons/`](https://github.com/Ambiguous-Interactive/DxMessaging/tree/master/Tests/Runtime/Comparisons).
 For a feature-by-feature discussion of when each approach wins, see the
-[[.-Comparisons|Comparisons guide]].
+[[Architecture-Comparisons|Comparisons guide]].
 
 ## Memory footprint and reclamation
 
@@ -188,6 +188,6 @@ the wall clock.
 For tuning recommendations, the public `Trim` and diagnostic-counter API
 surface, and worked examples (scene transitions, leak diagnosis, mobile
 caps, shipped-title configurations), see the
-[[..-Guides-Memory-Reclamation|Memory Reclamation guide]]. For the
+[[Guides-Memory-Reclamation|Memory Reclamation guide]]. For the
 parameter reference, see the
-[[..-Reference-Runtime-Settings|Runtime Settings reference]].
+[[Reference-Runtime-Settings|Runtime Settings reference]].

@@ -1,6 +1,6 @@
 # Troubleshooting -- Common Issues & Solutions
 
-[[..-Getting-Started|Back to Index]] | [[Faq|FAQ]] | [[..-Getting-Started-Getting-Started|Getting Started]] | [[Glossary]]
+[[Getting-Started|Back to Index]] | [[Reference-Faq|FAQ]] | [[Getting-Started-Getting-Started|Getting Started]] | [[Reference-Glossary|Glossary]]
 
 ---
 
@@ -9,17 +9,17 @@
 Use the Editor tools to locate the failed stage before changing code:
 
 1. Enable Editor diagnostics and open
-   [[..-Guides-Diagnostics#message-monitor|Message Monitor]]. If the emission
+   [[Guides-Diagnostics#message-monitor|Message Monitor]]. If the emission
    is absent, inspect the sender, route kind, and target/source context.
 1. Select the emission to inspect its exact message type and context. Enable
    stack-trace capture only when you need the emitting file and line.
 1. If the receiver uses a loaded-scene `MessagingComponent`, open
-   [[..-Guides-Diagnostics#flow-graph|Flow Graph]]. A missing component edge
+   [[Guides-Diagnostics#flow-graph|Flow Graph]]. A missing component edge
    points to registration, token state, or provider setup. An existing edge with
    no calls points to context mismatch, an interceptor veto, or disabled state.
    Direct bus or token registrations outside those components do not appear in
    the graph; use bus logs and registration counters for those paths.
-1. Check the [[..-Guides-Inspector-Overlay|Inspector overlay]] for missing
+1. Check the [[Guides-Inspector-Overlay|Inspector overlay]] for missing
    `MessageAwareComponent` base calls and provider warnings.
 
 Then check the matching cause below:
@@ -34,7 +34,7 @@ Then check the matching cause below:
   - **`base.OnEnable()` / `base.OnDisable()`** - Call these so the token actually enables/disables.
   - **`base.OnDestroy()`** - Call this if you override `OnDestroy()`, or registrations leak past the component's lifetime and held references prevent GC.
   - **Never use `new` to hide Unity methods** (e.g., `new void OnEnable()`); always use `override` and call `base.*`.
-  - For the complete table of guarded methods and the exact failure mode for each, see [[..-Getting-Started-Quick-Start#important-inheritance-and-base-calls|Inheritance and base calls]] in the quickstart.
+  - For the complete table of guarded methods and the exact failure mode for each, see [[Getting-Started-Quick-Start#important-inheritance-and-base-calls|Inheritance and base calls]] in the quickstart.
 
 ## Registration timing
 
@@ -59,7 +59,7 @@ Then check the matching cause below:
 
 - Prefer struct messages implementing the generic interfaces: `I*Message<T>`.
 - Use readonly by-reference handler overloads to avoid copies.
-- Register handlers once in `Awake`/setup, not every frame: each registration allocates a small bounded amount, while ordinary typed steady-state struct dispatch is allocation-free. Struct global accept-all dispatch boxes the message, and emission-site stack-trace capture allocates while enabled. See the [[Faq#does-dxmessaging-allocate-memory-is-dispatch-zero-gc|allocation FAQ]].
+- Register handlers once in `Awake`/setup, not every frame: each registration allocates a small bounded amount, while ordinary typed steady-state struct dispatch is allocation-free. Struct global accept-all dispatch boxes the message, and emission-site stack-trace capture allocates while enabled. See the [[Reference-Faq#does-dxmessaging-allocate-memory-is-dispatch-zero-gc|allocation FAQ]].
 
 ## Emitting while disabled
 
@@ -67,7 +67,7 @@ Then check the matching cause below:
 
 ## Diagnostics overhead
 
-- Diagnostics are off by default. Leave them off in release builds (`IMessageBus.GlobalDiagnosticsTargets = DiagnosticsTarget.Off`); enable them only when inspecting message history. See [[..-Guides-Diagnostics|Diagnostics]].
+- Diagnostics are off by default. Leave them off in release builds (`IMessageBus.GlobalDiagnosticsTargets = DiagnosticsTarget.Off`); enable them only when inspecting message history. See [[Guides-Diagnostics|Diagnostics]].
 
 ## Source generator did not generate Emit or handler methods
 
@@ -86,7 +86,7 @@ Then check the matching cause below:
   scene unload or other natural transitions. Slots that survive a forced
   trim correspond to active registrations.
 - Tune the reclamation policy through `DxMessagingRuntimeSettings`. See the
-  [[..-Guides-Memory-Reclamation|Memory Reclamation guide]] for tuning
+  [[Guides-Memory-Reclamation|Memory Reclamation guide]] for tuning
   recommendations and a leak-watching pattern.
 
 ---
@@ -94,13 +94,13 @@ Then check the matching cause below:
 ## Related Documentation
 
 - **Get Unstuck**
-  - to [[Faq|FAQ]] -- Common questions answered
-  - to [[..-Getting-Started-Getting-Started|Getting Started]] -- Learn the basics
-  - to [[Glossary]] -- Understand the terminology
+  - to [[Reference-Faq|FAQ]] -- Common questions answered
+  - to [[Getting-Started-Getting-Started|Getting Started]] -- Learn the basics
+  - to [[Reference-Glossary|Glossary]] -- Understand the terminology
 - **Debug & Inspect**
-  - to [[..-Guides-Diagnostics|Diagnostics]] -- Inspector tools and debugging
-  - to [[..-Concepts-Listening-Patterns|Listening Patterns]] -- Verify you're listening correctly
-  - to [[..-Concepts-Message-Types|Message Types]] -- Ensure you're using the right type
+  - to [[Guides-Diagnostics|Diagnostics]] -- Inspector tools and debugging
+  - to [[Concepts-Listening-Patterns|Listening Patterns]] -- Verify you're listening correctly
+  - to [[Concepts-Message-Types|Message Types]] -- Ensure you're using the right type
 - **Examples**
   - to [Mini Combat sample](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) -- See working code
-  - to [[..-Guides-Patterns|Common Patterns]] -- Real-world solutions
+  - to [[Guides-Patterns|Common Patterns]] -- Real-world solutions

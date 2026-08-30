@@ -250,7 +250,7 @@ Do's
 - Listeners registered **during** an emission will **not** run for that emission -- they only become active for the **next** emission.
 - This prevents infinite loops (e.g., a handler that registers itself won't recurse).
 - This applies to all message types (Untargeted, Targeted, Broadcast) and all listener types.
-- See [[..-Concepts-Interceptors-And-Ordering#snapshot-semantics-frozen-listener-lists|Interceptors & Ordering]] for detailed examples.
+- See [[Concepts-Interceptors-And-Ordering#snapshot-semantics-frozen-listener-lists|Interceptors & Ordering]] for detailed examples.
 
 Don'ts
 
@@ -310,6 +310,6 @@ More advanced use cases
 
 Related
 
-- [[Unity-Integration|Unity Integration]]
-- [[Diagnostics|Diagnostics (Inspector)]]
-- [[..-Advanced-String-Messages|String Messages]]
+- [[Guides-Unity-Integration|Unity Integration]]
+- [[Guides-Diagnostics|Diagnostics (Inspector)]]
+- [[Advanced-String-Messages|String Messages]]

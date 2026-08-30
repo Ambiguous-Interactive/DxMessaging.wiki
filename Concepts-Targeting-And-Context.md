@@ -430,7 +430,7 @@ heal.EmitAt(gameObject);  // Both GameObject
 1. Registration happened after emission
 1. Using wrong bus (local vs global)
 
-See [[..-Reference-Troubleshooting|Troubleshooting]] for more debugging tips.
+See [[Reference-Troubleshooting|Troubleshooting]] for more debugging tips.
 
 ## Quick Reference
 
@@ -445,8 +445,8 @@ See [[..-Reference-Troubleshooting|Troubleshooting]] for more debugging tips.
 
 ## See Also
 
-- **[[..-Advanced-Emit-Shorthands|Emit Shorthands]]** -- Concise ways to emit messages
-- **[[Message-Types|Message Types]]** -- Understanding Untargeted, Targeted, and Broadcast
-- **[[..-Guides-Unity-Integration|Unity Integration]]** -- MessageAwareComponent and lifecycle
-- **[[..-Reference-Quick-Reference|Quick Reference]]** -- API cheat sheet
-- **[[..-Reference-Troubleshooting|Troubleshooting]]** -- Solving common issues
+- **[[Advanced-Emit-Shorthands|Emit Shorthands]]** -- Concise ways to emit messages
+- **[[Concepts-Message-Types|Message Types]]** -- Understanding Untargeted, Targeted, and Broadcast
+- **[[Guides-Unity-Integration|Unity Integration]]** -- MessageAwareComponent and lifecycle
+- **[[Reference-Quick-Reference|Quick Reference]]** -- API cheat sheet
+- **[[Reference-Troubleshooting|Troubleshooting]]** -- Solving common issues

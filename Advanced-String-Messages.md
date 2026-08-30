@@ -68,5 +68,5 @@ Tips
 
 Related
 
-- [[..-Concepts-Message-Types|Message Types]]
-- [[..-Guides-Diagnostics|Diagnostics]]
+- [[Concepts-Message-Types|Message Types]]
+- [[Guides-Diagnostics|Diagnostics]]

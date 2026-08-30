@@ -1,6 +1,6 @@
 # Mental Model: How to Think About DxMessaging
 
-[[Home|Concepts Index]] | [[Message-Types|Message Types]] | [[..-Getting-Started-Getting-Started|Getting Started]]
+[[Concepts|Concepts Index]] | [[Concepts-Message-Types|Message Types]] | [[Getting-Started-Getting-Started|Getting Started]]
 
 ---
 
@@ -384,7 +384,7 @@ Design your handlers to be fast and non-blocking.
 
 ## Next Steps
 
-- [[Message-Types|Message Types]]: Detailed reference for all three types
-- [[Listening-Patterns|Listening Patterns]]: All the ways to receive messages
-- [[..-Getting-Started-Getting-Started|Getting Started]]: Hands-on walkthrough
-- [[..-Guides-Patterns|Patterns Guide]]: Real-world usage patterns
+- [[Concepts-Message-Types|Message Types]]: Detailed reference for all three types
+- [[Concepts-Listening-Patterns|Listening Patterns]]: All the ways to receive messages
+- [[Getting-Started-Getting-Started|Getting Started]]: Hands-on walkthrough
+- [[Guides-Patterns|Patterns Guide]]: Real-world usage patterns

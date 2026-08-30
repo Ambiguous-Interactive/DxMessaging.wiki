@@ -18,7 +18,7 @@ This combination provides:
 
 ## Supported Frameworks
 
-### [[Vcontainer|VContainer]]
+### [[Integrations-Vcontainer|VContainer]]
 
 Fast, lightweight DI with minimal overhead. Features scoped lifetimes for per-scene message buses.
 
@@ -28,7 +28,7 @@ builder.Register<IMessageBus>(Lifetime.Scoped)
     .AsSelf();
 ```
 
-### [[Zenject]]
+### [[Integrations-Zenject|Zenject]]
 
 Feature-rich DI with extensive Unity integration. Supports complex binding scenarios and sub-containers.
 
@@ -38,7 +38,7 @@ Container.Bind<IMessageBus>()
     .AsSingle();
 ```
 
-### [[Reflex]]
+### [[Integrations-Reflex|Reflex]]
 
 Modern, reflection-free DI designed for performance. Zero-allocation resolution with AOT support.
 

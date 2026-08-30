@@ -1,6 +1,6 @@
 # Testing with DxMessaging
 
-[[..-Getting-Started|<- Back to Index]] | [[Patterns]] | [[..-Advanced-Runtime-Configuration|Runtime Configuration]]
+[[Getting-Started|<- Back to Index]] | [[Guides-Patterns|Patterns]] | [[Advanced-Runtime-Configuration|Runtime Configuration]]
 
 ---
 
@@ -238,6 +238,6 @@ public sealed class EmptyMessageAwareComponent : MessageAwareComponent { }
 
 ## See Also
 
-- **[[Patterns]]** - Pattern #6 (Local Bus Islands) and #12 (Testing)
-- **[[..-Advanced-Runtime-Configuration|Runtime Configuration]]** - MessageBus configuration options
-- **[[..-Getting-Started|Back to Documentation Hub]]** - Browse all docs
+- **[[Guides-Patterns|Patterns]]** - Pattern #6 (Local Bus Islands) and #12 (Testing)
+- **[[Advanced-Runtime-Configuration|Runtime Configuration]]** - MessageBus configuration options
+- **[[Getting-Started|Back to Documentation Hub]]** - Browse all docs

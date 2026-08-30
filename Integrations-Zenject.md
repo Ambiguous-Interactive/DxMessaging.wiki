@@ -1,6 +1,6 @@
 # DxMessaging + Zenject
 
-[[Home|Back to Integrations Overview]]
+[[Integrations|Back to Integrations Overview]]
 
 ---
 
@@ -331,6 +331,6 @@ public class GameInitializerTests : ZenjectUnitTestFixture
 
 ## Next Steps
 
-- **[[Vcontainer|VContainer Integration]]** -- Lightweight alternative to Zenject
-- **[[Reflex|Reflex Integration]]** -- Minimal DI framework
-- **[[..-Getting-Started|Back to Documentation Hub]]** -- Browse all docs
+- **[[Integrations-Vcontainer|VContainer Integration]]** -- Lightweight alternative to Zenject
+- **[[Integrations-Reflex|Reflex Integration]]** -- Minimal DI framework
+- **[[Getting-Started|Back to Documentation Hub]]** -- Browse all docs

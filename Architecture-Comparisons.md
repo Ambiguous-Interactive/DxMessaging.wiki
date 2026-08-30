@@ -28,13 +28,13 @@
 
 ## Performance Benchmarks
 
-The live cross-library comparison matrix is now CI-generated into [[.-Performance|Performance Benchmarks]] on every push (Standalone IL2CPP Release, the build shape shipped games run); see the [comparison suite source](https://github.com/Ambiguous-Interactive/DxMessaging/tree/master/Tests/Runtime/Comparisons) for the scenario bridges. The [[.-Performance|live tables]] are the source of truth; the snapshot below is retained only as dated historical context.
+The live cross-library comparison matrix is now CI-generated into [[Architecture-Performance|Performance Benchmarks]] on every push (Standalone IL2CPP Release, the build shape shipped games run); see the [comparison suite source](https://github.com/Ambiguous-Interactive/DxMessaging/tree/master/Tests/Runtime/Comparisons) for the scenario bridges. The [[Architecture-Performance|live tables]] are the source of truth; the snapshot below is retained only as dated historical context.
 
 ### Historical snapshot (early PlayMode Mono run, Windows)
 
 These figures are from an early PlayMode Mono benchmark run on Windows, kept to
 show the relative ordering at the time. They are **superseded** by the live
-[[.-Performance|Standalone IL2CPP tables]] -- do not cite them as current
+[[Architecture-Performance|Standalone IL2CPP tables]] -- do not cite them as current
 numbers.
 
 | Message Tech                       | Operations / Second | Allocations? |
@@ -88,7 +88,7 @@ Simple pub/sub with automatic lifecycle management and debugging?
 - **MessagePipe:** DI-first messaging that leads DxMessaging in several current scenarios
 - **Zenject Signals:** Decoupled messaging integrated with Zenject dependency injection
 
-> **💡 Note:** DxMessaging works both standalone (zero dependencies) AND with DI frameworks. See [[..-Integrations|Integration Guides]] for Zenject, VContainer, and Reflex.
+> **💡 Note:** DxMessaging works both standalone (zero dependencies) AND with DI frameworks. See [[Integrations|Integration Guides]] for Zenject, VContainer, and Reflex.
 
 ---
 
@@ -229,7 +229,7 @@ leftClick.Merge(rightClick).Subscribe(_ => Debug.Log("Any click!"));
 | **Primary Use Case**     | Stream transformations                                               | Pub/sub messaging                                                    |
 | **Unity Compatibility**  | Built for Unity                                                      | Built for Unity                                                      |
 | **Dependencies**         | Standalone                                                           | Standalone                                                           |
-| **Performance**          | [[.-Performance#latest-ci-performance-results|Current CI results]] | [[.-Performance#latest-ci-performance-results|Current CI results]] |
+| **Performance**          | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] |
 | **Allocations**          | Can allocate                                                         | Zero (structs)                                                       |
 | **Learning Curve**       | Steep (Rx paradigm)                                                  | Moderate                                                             |
 | **Setup Complexity**     | Low                                                                  | Plug-and-play                                                        |
@@ -379,7 +379,7 @@ public class AchievementSystem
 | **Primary Use Case**     | High-perf DI messaging                                               | Pub/sub messaging                                                    |
 | **Unity Compatibility**  | Built for Unity                                                      | Built for Unity                                                      |
 | **Dependencies**         | DI container required                                                | Standalone                                                           |
-| **Performance**          | [[.-Performance#latest-ci-performance-results|Current CI results]] | [[.-Performance#latest-ci-performance-results|Current CI results]] |
+| **Performance**          | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] |
 | **Allocations**          | Zero (structs)                                                       | Zero (structs)                                                       |
 | **Learning Curve**       | Moderate (DI)                                                        | Moderate                                                             |
 | **Setup Complexity**     | DI setup required                                                    | Plug-and-play                                                        |
@@ -399,17 +399,17 @@ public class AchievementSystem
 | **Leak Detection**       | Roslyn analyzer                                                      | Automatic lifecycle                                                  |
 
 **Bottom Line:** MessagePipe is DI-first and leads DxMessaging in several
-[[.-Performance#latest-ci-performance-results|current comparison scenarios]].
+[[Architecture-Performance#latest-ci-performance-results|current comparison scenarios]].
 DxMessaging is Unity-first with lifecycle awareness and debugging. Choose from
 the topology your game uses, not a blanket throughput ranking.
 
 **Note on Performance:** Read the
-[[.-Performance#latest-ci-performance-results|current Standalone IL2CPP comparison]]
+[[Architecture-Performance#latest-ci-performance-results|current Standalone IL2CPP comparison]]
 instead of a copied rate. MessagePipe leads several current raw-dispatch
 scenarios; DxMessaging leads keyed dispatch in some runs. Measure the topology
 your game uses before choosing on throughput alone.
 
-> **💡 Want both?** DxMessaging integrates with DI frameworks! See [[..-Integrations|DI Integration Guides]] for Zenject, VContainer, and Reflex. Use DI for service construction, DxMessaging for event communication.
+> **💡 Want both?** DxMessaging integrates with DI frameworks! See [[Integrations|DI Integration Guides]] for Zenject, VContainer, and Reflex. Use DI for service construction, DxMessaging for event communication.
 
 ---
 
@@ -553,7 +553,7 @@ public class AchievementSystem
 | **Primary Use Case**     | DI-integrated messaging                                              | Pub/sub messaging                                                    |
 | **Unity Compatibility**  | Built for Unity                                                      | Built for Unity                                                      |
 | **Dependencies**         | Zenject required                                                     | Standalone                                                           |
-| **Performance**          | [[.-Performance#latest-ci-performance-results|Current CI results]] | [[.-Performance#latest-ci-performance-results|Current CI results]] |
+| **Performance**          | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] |
 | **Allocations**          | Can allocate                                                         | Zero (structs)                                                       |
 | **Learning Curve**       | Steep (Zenject+Signals)                                              | Moderate                                                             |
 | **Setup Complexity**     | Installers required                                                  | Plug-and-play                                                        |
@@ -573,7 +573,7 @@ public class AchievementSystem
 
 **Bottom Line:** Zenject Signals are well-suited if you're already invested in Zenject and value testability through DI. DxMessaging offers standalone messaging without requiring DI setup, and includes Unity-specific features.
 
-> **💡 Using Zenject?** DxMessaging integrates with Zenject. See the [[..-Integrations-Zenject|DxMessaging + Zenject Integration Guide]] for setup. Use DxMessaging's priorities, interceptors, and visual diagnostics with Zenject's DI.
+> **💡 Using Zenject?** DxMessaging integrates with Zenject. See the [[Integrations-Zenject|DxMessaging + Zenject Integration Guide]] for setup. Use DxMessaging's priorities, interceptors, and visual diagnostics with Zenject's DI.
 
 ---
 
@@ -620,7 +620,7 @@ public class AchievementSystem
 
 For detailed migration patterns, interoperability strategies, and code examples, see:
 
-#### to [[..-Guides-Patterns#14-compatibility-with-scriptable-object-architecture-soa|SOA Compatibility Guide]]
+#### to [[Guides-Patterns#14-compatibility-with-scriptable-object-architecture-soa|SOA Compatibility Guide]]
 
 Includes:
 
@@ -758,7 +758,7 @@ public class UI : MonoBehaviour
 | **Primary Use Case**     | Simple callbacks                                                     | Pub/sub messaging                                                    |
 | **Unity Compatibility**  | Built into C#                                                        | Built for Unity                                                      |
 | **Dependencies**         | None (language)                                                      | Standalone                                                           |
-| **Performance**          | [[.-Performance#latest-ci-performance-results|Current CI results]] | [[.-Performance#latest-ci-performance-results|Current CI results]] |
+| **Performance**          | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] |
 | **Allocations**          | Zero (basic)                                                         | Zero (structs)                                                       |
 | **Learning Curve**       | None                                                                 | Moderate                                                             |
 | **Setup Complexity**     | Minimal                                                              | Moderate                                                             |
@@ -780,7 +780,7 @@ public class UI : MonoBehaviour
 **Bottom Line:** C# events lead the current basic callback scenarios and remain
 simple for local callbacks. DxMessaging is better for complex, decoupled systems
 where lifecycle management, debugging, and execution control matter. Read the
-[[.-Performance#latest-ci-performance-results|current measurements]] for the
+[[Architecture-Performance#latest-ci-performance-results|current measurements]] for the
 actual runner and topology.
 
 ---
@@ -900,7 +900,7 @@ public class UI : MonoBehaviour
 | **Primary Use Case**     | Inspector wiring                                                     | Pub/sub messaging                                                    |
 | **Unity Compatibility**  | Built into Unity                                                     | Built for Unity                                                      |
 | **Dependencies**         | None (Unity)                                                         | Standalone                                                           |
-| **Performance**          | [[.-Performance#latest-ci-performance-results|Current CI results]] | [[.-Performance#latest-ci-performance-results|Current CI results]] |
+| **Performance**          | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] |
 | **Allocations**          | Boxing                                                               | Zero (structs)                                                       |
 | **Learning Curve**       | Minimal                                                              | Moderate                                                             |
 | **Setup Complexity**     | Inspector                                                            | Code-based                                                           |
@@ -1039,7 +1039,7 @@ public class Weapon : MonoBehaviour
 | **Primary Use Case**     | Legacy GameObject calls                                              | Pub/sub messaging                                                    |
 | **Unity Compatibility**  | Built into Unity                                                     | Built for Unity                                                      |
 | **Dependencies**         | None (Unity)                                                         | Standalone                                                           |
-| **Performance**          | [[.-Performance#latest-ci-performance-results|Current CI results]] | [[.-Performance#latest-ci-performance-results|Current CI results]] |
+| **Performance**          | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] |
 | **Allocations**          | Heavy boxing                                                         | Zero (structs)                                                       |
 | **Learning Curve**       | Minimal                                                              | Moderate                                                             |
 | **Setup Complexity**     | None                                                                 | Moderate                                                             |
@@ -1207,7 +1207,7 @@ public class UI : MonoBehaviour
 | **Primary Use Case**     | Global event hub                                                     | Pub/sub messaging                                                    |
 | **Unity Compatibility**  | Works in Unity                                                       | Built for Unity                                                      |
 | **Dependencies**         | None (custom)                                                        | Standalone                                                           |
-| **Performance**          | [[.-Performance#latest-ci-performance-results|Current CI results]] | [[.-Performance#latest-ci-performance-results|Current CI results]] |
+| **Performance**          | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] |
 | **Allocations**          | Zero (basic)                                                         | Zero (structs)                                                       |
 | **Learning Curve**       | Minimal                                                              | Moderate                                                             |
 | **Setup Complexity**     | Minimal                                                              | Moderate                                                             |
@@ -1327,7 +1327,7 @@ msg.EmitGameObjectBroadcast(gameObject);
 #### Hard Numbers
 
 - C# events and DxMessaging: see the
-  [[.-Performance#latest-ci-performance-results|current CI measurements]]
+  [[Architecture-Performance#latest-ci-performance-results|current CI measurements]]
 - Memory: Zero allocations for struct messages
 
 **Verdict:** For UI, gameplay events, scene management -> DxMessaging overhead is negligible. For ECS architectures processing millions of events per frame -> consider raw delegates or native code, which are better suited for that specific use case.
@@ -1389,9 +1389,9 @@ _ = debugToken.RegisterBroadcastWithoutSource<TookDamage>(
 );
 ```
 
-Use [[..-Guides-Diagnostics#message-monitor|Message Monitor]] to find the
+Use [[Guides-Diagnostics#message-monitor|Message Monitor]] to find the
 emission and its call site. For a loaded-scene `MessagingComponent`, use
-[[..-Guides-Diagnostics#flow-graph|Flow Graph]] to inspect the matching receiver
+[[Guides-Diagnostics#flow-graph|Flow Graph]] to inspect the matching receiver
 route; use bus logs or counters for direct registrations outside those
 components.
 
@@ -1470,7 +1470,7 @@ public void TestAchievementSystem() {
 | ------------------------ | -------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------- |
 | **Primary Use Case**     | Pub/sub messaging                                                    | Stream transformations                                               | High-perf DI messaging                                               | DI-integrated messaging                                              |
 | **Unity Compatibility**  | Built for Unity                                                      | Built for Unity                                                      | Built for Unity                                                      | Built for Unity                                                      |
-| **Performance**          | [[.-Performance#latest-ci-performance-results|Current CI results]] | [[.-Performance#latest-ci-performance-results|Current CI results]] | [[.-Performance#latest-ci-performance-results|Current CI results]] | [[.-Performance#latest-ci-performance-results|Current CI results]] |
+| **Performance**          | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] |
 | **Zero Allocations**     | (structs)                                                            | Can allocate                                                         | (structs)                                                            | Can allocate                                                         |
 | **Unity Integration**    | Deep (lifecycle)                                                     | Good (UI/async)                                                      | Basic (no lifecycle)                                                 | Good (DI-managed)                                                    |
 | **Visual Diagnostics**   | Monitor + graph                                                      | No                                                                   | No                                                                   | No                                                                   |
@@ -1496,7 +1496,7 @@ public void TestAchievementSystem() {
 | -------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------- |
 | **Setup Complexity** | Minimal                                                              | Simple                                                               | Asset creation                                                       | Moderate                                                             | Moderate                                                             |
 | **Boilerplate**      | Low                                                                  | Low                                                                  | High                                                                 | Medium                                                               | Medium                                                               |
-| **Performance**      | [[.-Performance#latest-ci-performance-results|Current CI results]] | [[.-Performance#latest-ci-performance-results|Current CI results]] | [[.-Performance#latest-ci-performance-results|Current CI results]] | [[.-Performance#latest-ci-performance-results|Current CI results]] | [[.-Performance#latest-ci-performance-results|Current CI results]] |
+| **Performance**      | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] |
 | **Decoupling**       | Tight                                                                | Hidden                                                               | Good                                                                 | Good                                                                 | Excellent                                                            |
 | **Designer Control** | None                                                                 | High                                                                 | High                                                                 | None                                                                 | None                                                                 |
 | **Lifecycle Safety** | Manual                                                               | Unity-managed                                                        | Manual persist                                                       | Manual                                                               | Automatic                                                            |
@@ -1516,7 +1516,7 @@ public void TestAchievementSystem() {
 - **Designer-driven workflow:** SOA has value (Inspector wiring) but consider maintenance costs
 - **Legacy SOA project:** Use Pattern B (keep SOs for configs, migrate events to DxMessaging)
 - **Performance-critical (millions of messages/frame):** Compare the exact
-  topology in the [[.-Performance#latest-ci-performance-results|current CI results]];
+  topology in the [[Architecture-Performance#latest-ci-performance-results|current CI results]];
   different libraries lead different scenarios
 - **Performance-critical (Unity-specific):** DxMessaging (strong performance + Unity integration)
 - **UI-heavy:** DxMessaging provides decoupled updates and global observers for UI state
@@ -1594,7 +1594,7 @@ public void TestAchievementSystem() {
 - [x] Team is already heavily invested in SOA with many existing assets
 - [x] Designer empowerment is the absolute top priority
 - **BUT:** Consider migration costs and maintainability issues (see [Anti-SOA critique](https://github.com/cathei/AntiScriptableObjectArchitecture))
-- **Alternative:** Use ScriptableObjects for configs only + DxMessaging for events (Pattern B in [[..-Guides-Patterns#14-compatibility-with-scriptable-object-architecture-soa|SOA Guide]])
+- **Alternative:** Use ScriptableObjects for configs only + DxMessaging for events (Pattern B in [[Guides-Patterns#14-compatibility-with-scriptable-object-architecture-soa|SOA Guide]])
 
 ### Static Event Bus Wins When
 
@@ -1608,7 +1608,7 @@ public void TestAchievementSystem() {
 1. Learning curve (~1-2 days to feel comfortable)
 1. More upfront code (message definitions)
 1. More routing work than raw C# events; measure the relevant
-   [[.-Performance#latest-ci-performance-results|current scenario]]
+   [[Architecture-Performance#latest-ci-performance-results|current scenario]]
 1. Can't return values (fire-and-forget only)
 
 ### Benefits
@@ -1699,6 +1699,6 @@ If you're reading this and thinking:
 
 See also
 
-- [[..-Concepts-Message-Types|Message Types]]
-- [[..-Guides-Diagnostics|Diagnostics (Editor inspector)]]
-- [[..-Guides-Migration-Guide|Migration Guide]] - How to adopt gradually
+- [[Concepts-Message-Types|Message Types]]
+- [[Guides-Diagnostics|Diagnostics (Editor inspector)]]
+- [[Guides-Migration-Guide|Migration Guide]] - How to adopt gradually

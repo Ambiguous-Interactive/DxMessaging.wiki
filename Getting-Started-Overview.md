@@ -1,6 +1,6 @@
 # Overview
 
-[[Home|Back to Index]] | [[Getting-Started|Getting Started]] | [[Quick-Start|Quick Start]] | [[Visual-Guide|Visual Guide]]
+[[Getting-Started|Back to Index]] | [[Getting-Started-Getting-Started|Getting Started]] | [[Getting-Started-Quick-Start|Quick Start]] | [[Getting-Started-Visual-Guide|Visual Guide]]
 
 ---
 
@@ -146,18 +146,18 @@ _ = Token.RegisterBroadcastWithoutSource<TookDamage>(
 
 ### Start Here
 
-- -> [[..-Concepts-Mental-Model|Mental Model]] (10 min) - Philosophy and first principles
-- -> [[Visual-Guide|Visual Guide]] (5 min) - Beginner-friendly introduction
-- -> [[Getting-Started|Getting Started]] (10 min) - Complete guide
-- -> [[Quick-Start|Quick Start]] (5 min) - Working example
+- -> [[Concepts-Mental-Model|Mental Model]] (10 min) - Philosophy and first principles
+- -> [[Getting-Started-Visual-Guide|Visual Guide]] (5 min) - Beginner-friendly introduction
+- -> [[Getting-Started-Getting-Started|Getting Started]] (10 min) - Complete guide
+- -> [[Getting-Started-Quick-Start|Quick Start]] (5 min) - Working example
 
 #### Go Deeper
 
-- -> [[..-Concepts-Message-Types|Message Types]] - When to use Untargeted/Targeted/Broadcast
-- -> [[..-Architecture-Comparisons|Comparisons]] - DxMessaging vs alternatives
-- -> [[..-Architecture-Design-And-Architecture|Design & Architecture]] - How it works
+- -> [[Concepts-Message-Types|Message Types]] - When to use Untargeted/Targeted/Broadcast
+- -> [[Architecture-Comparisons|Comparisons]] - DxMessaging vs alternatives
+- -> [[Architecture-Design-And-Architecture|Design & Architecture]] - How it works
 
 ##### Install & Setup
 
-- -> [[Install]] - Installation guide
-- -> [[..-Reference-Compatibility|Compatibility]] - Unity versions
+- -> [[Getting-Started-Install|Install]] - Installation guide
+- -> [[Reference-Compatibility|Compatibility]] - Unity versions

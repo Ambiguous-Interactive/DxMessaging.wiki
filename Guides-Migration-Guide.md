@@ -76,7 +76,7 @@ does not make the referenced object's fields immutable.
 ### Goal: Get comfortable without touching production code
 
 1. **Install DxMessaging** via Package Manager
-1. **Read the [[..-Getting-Started-Visual-Guide|Visual Guide]]** (5 minutes)
+1. **Read the [[Getting-Started-Visual-Guide|Visual Guide]]** (5 minutes)
 1. **Import the Mini Combat sample** from Package Manager
 1. **Create a throwaway test scene** and try:
 
@@ -310,9 +310,9 @@ diagnostics.
   to active registrations.
 
 For tuning, scenario tables, and worked examples, see the
-[[Memory-Reclamation|Memory Reclamation guide]]. For asset parameters,
+[[Guides-Memory-Reclamation|Memory Reclamation guide]]. For asset parameters,
 defaults, and the full diagnostic API, see the
-[[..-Reference-Runtime-Settings|Runtime Settings reference]].
+[[Reference-Runtime-Settings|Runtime Settings reference]].
 
 ## Coexistence Patterns
 
@@ -455,7 +455,7 @@ door.Close();
 #### Solution
 
 - Schedule a 30-minute walkthrough
-- Share the [[..-Getting-Started-Visual-Guide|Visual Guide]]
+- Share the [[Getting-Started-Visual-Guide|Visual Guide]]
 - Pair program on first migrations
 - Document team conventions in your wiki
 
@@ -619,4 +619,4 @@ Profile early, measure impact.
 
 ---
 
-**Questions?** See [[..-Reference-Faq|FAQ]] | **Need patterns?** See [[Patterns|Common Patterns]]
+**Questions?** See [[Reference-Faq|FAQ]] | **Need patterns?** See [[Guides-Patterns|Common Patterns]]

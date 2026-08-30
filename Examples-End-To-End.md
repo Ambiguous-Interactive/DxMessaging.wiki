@@ -168,10 +168,10 @@ Diagnostics (Editor)
   message-to-receiver routes and select a route for delivery evidence.
 - Select a `MessagingComponent` to inspect its local buffer, registrations, and
   lifecycle warnings.
-- See the [[..-Guides-Diagnostics|Diagnostics guide]] for filters, call-site
+- See the [[Guides-Diagnostics|Diagnostics guide]] for filters, call-site
   capture, and screenshots of both tools.
 
 Notes
 
-- Use component vs gameObject context consistently for targeted/broadcast messages (see [[..-Concepts-Targeting-And-Context|Targeting & Context]]).
+- Use component vs gameObject context consistently for targeted/broadcast messages (see [[Concepts-Targeting-And-Context|Targeting & Context]]).
 - For tests/subsystems, use a local MessageBus and pass it to the token factory.

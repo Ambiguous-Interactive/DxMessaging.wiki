@@ -1,12 +1,12 @@
 # Quick Start - Your First Message in 5 Minutes
 
-[[Home|Back to Index]] | [[Getting-Started|Getting Started]] | [[Visual-Guide|Visual Guide]] | [Samples](https://github.com/Ambiguous-Interactive/DxMessaging/tree/master/Samples~)
+[[Getting-Started|Back to Index]] | [[Getting-Started-Getting-Started|Getting Started]] | [[Getting-Started-Visual-Guide|Visual Guide]] | [Samples](https://github.com/Ambiguous-Interactive/DxMessaging/tree/master/Samples~)
 
 ---
 
 **Goal:** Get a working message system in 5 minutes. Copy the scripts, add two components, and run.
 
-**Stuck?** -> [[..-Reference-Troubleshooting|Troubleshooting]] | [[..-Reference-Faq|FAQ]]
+**Stuck?** -> [[Reference-Troubleshooting|Troubleshooting]] | [[Reference-Faq|FAQ]]
 
 ---
 
@@ -67,7 +67,7 @@ public sealed class DamageReceiver : MessageAwareComponent
 
 > **Important**
 >
-> If you override any of the lifecycle methods that DxMessaging hooks, your override **must** call the matching base method first. Forgetting this is silent: no errors, no compile failure, just dead handlers. The Roslyn analyzer (DXMSG006) and the [[..-Guides-Inspector-Overlay|Inspector overlay]] will flag the mistake, but they fire after the broken code is already written.
+> If you override any of the lifecycle methods that DxMessaging hooks, your override **must** call the matching base method first. Forgetting this is silent: no errors, no compile failure, just dead handlers. The Roslyn analyzer (DXMSG006) and the [[Guides-Inspector-Overlay|Inspector overlay]] will flag the mistake, but they fire after the broken code is already written.
 
 The five guarded methods, with what breaks if you forget the base call:
 
@@ -81,7 +81,7 @@ The five guarded methods, with what breaks if you forget the base call:
 
 `Start`, `Update`, `FixedUpdate`, `LateUpdate`, and `OnApplicationQuit` are not hooked. You can override them without calling base.
 
-See [[..-Reference-Analyzers#dxmsg006-missing-base-call|DXMSG006 in the analyzer reference]] and the symptom-first [[..-Reference-Troubleshooting|troubleshooting guide]].
+See [[Reference-Analyzers#dxmsg006-missing-base-call|DXMSG006 in the analyzer reference]] and the symptom-first [[Reference-Troubleshooting|troubleshooting guide]].
 
 ### Step 3: Add a hazard
 
@@ -131,20 +131,20 @@ to learn when a global announcement or source-bound event fits better than this 
 ## Next Steps
 
 - **Understand What You Did**
-  - -> [[..-Concepts-Mental-Model|Mental Model]] (10 min) - Philosophy and first principles
-  - -> [[Getting-Started|Getting Started Guide]] (10 min) - Full explanation with examples
-  - -> [[Visual-Guide|Visual Guide]] (5 min) - Pictures and analogies
+  - -> [[Concepts-Mental-Model|Mental Model]] (10 min) - Philosophy and first principles
+  - -> [[Getting-Started-Getting-Started|Getting Started Guide]] (10 min) - Full explanation with examples
+  - -> [[Getting-Started-Visual-Guide|Visual Guide]] (5 min) - Pictures and analogies
 - **Try Real Examples**
   - -> [Mini Combat sample](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) - Working combat example
   - -> [UI Buttons + Inspector sample](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/UI%20Buttons%20%2B%20Inspector/README.md) - See diagnostics in action
 - **Go Deeper**
-  - -> [[..-Concepts-Message-Types|Message Types]] (10 min) - When to use which type
-  - -> [[..-Guides-Patterns|Common Patterns]] (15 min) - Real-world solutions
-  - -> [[..-Concepts-Interceptors-And-Ordering|Interceptors & Ordering]] (10 min) - Advanced control
+  - -> [[Concepts-Message-Types|Message Types]] (10 min) - When to use which type
+  - -> [[Guides-Patterns|Common Patterns]] (15 min) - Real-world solutions
+  - -> [[Concepts-Interceptors-And-Ordering|Interceptors & Ordering]] (10 min) - Advanced control
 - **Reference**
-  - -> [[..-Reference-Quick-Reference|Quick Reference]] - Cheat sheet
-  - -> [[..-Reference-Reference|API Reference]] - Complete API
-  - -> [[..-Reference-Troubleshooting|Troubleshooting]] - Fix common issues
+  - -> [[Reference-Quick-Reference|Quick Reference]] - Cheat sheet
+  - -> [[Reference-Reference|API Reference]] - Complete API
+  - -> [[Reference-Troubleshooting|Troubleshooting]] - Fix common issues
 
 ---
 

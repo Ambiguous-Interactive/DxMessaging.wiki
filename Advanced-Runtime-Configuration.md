@@ -429,18 +429,18 @@ mode is running.
 
 For scenario-driven tuning recommendations, the public `Trim` and
 diagnostic-counter API surface, and worked examples for scene transitions
-and leak diagnosis, see the [[..-Guides-Memory-Reclamation|Memory Reclamation guide]].
+and leak diagnosis, see the [[Guides-Memory-Reclamation|Memory Reclamation guide]].
 For the full parameter reference (including defaults, mins, and tooltip
-text), see the [[..-Reference-Runtime-Settings|Runtime Settings reference]].
+text), see the [[Reference-Runtime-Settings|Runtime Settings reference]].
 
 ---
 
 ## See Also
 
-- **[[..-Guides-Memory-Reclamation|Memory Reclamation Guide]]** -- when reclamation runs, how to tune it, and how to verify it
-- **[[..-Reference-Runtime-Settings|Runtime Settings Reference]]** -- complete parameter reference for `DxMessagingRuntimeSettings`
-- **[[Message-Bus-Providers|Message Bus Providers]]** -- ScriptableObject-based provider system for design-time configuration
-- **[[Registration-Builders|Registration Builders]]** -- Fluent API for building message registrations with priority and lifecycle control
-- **[[..-Integrations|DI Integration Guides]]** -- Zenject, VContainer, and Reflex integration patterns
-- **[[..-Guides-Testing|Testing Guide]]** -- Patterns for unit-testing handlers, isolating per-test buses, and asserting on emission history
-- **[[..-Getting-Started|Back to Documentation Hub]]** -- Browse all docs
+- **[[Guides-Memory-Reclamation|Memory Reclamation Guide]]** -- when reclamation runs, how to tune it, and how to verify it
+- **[[Reference-Runtime-Settings|Runtime Settings Reference]]** -- complete parameter reference for `DxMessagingRuntimeSettings`
+- **[[Advanced-Message-Bus-Providers|Message Bus Providers]]** -- ScriptableObject-based provider system for design-time configuration
+- **[[Advanced-Registration-Builders|Registration Builders]]** -- Fluent API for building message registrations with priority and lifecycle control
+- **[[Integrations|DI Integration Guides]]** -- Zenject, VContainer, and Reflex integration patterns
+- **[[Guides-Testing|Testing Guide]]** -- Patterns for unit-testing handlers, isolating per-test buses, and asserting on emission history
+- **[[Getting-Started|Back to Documentation Hub]]** -- Browse all docs

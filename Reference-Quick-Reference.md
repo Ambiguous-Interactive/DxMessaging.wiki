@@ -222,18 +222,18 @@ public sealed class ScenePresenter : MessageAwareComponent
 | `bus.OccupiedTargetSlots`       | Count of distinct (type, target) context tuples currently occupied on the bus.    |
 
 For tuning, scenario tables, and a leak-watching pattern see the
-[[..-Guides-Memory-Reclamation|Memory Reclamation guide]]. For the asset
+[[Guides-Memory-Reclamation|Memory Reclamation guide]]. For the asset
 parameters and defaults see the
-[[Runtime-Settings|Runtime Settings reference]].
+[[Reference-Runtime-Settings|Runtime Settings reference]].
 
 ## See also
 
-- [[..-Advanced-Emit-Shorthands|Emit Shorthands]]
-- [[..-Guides-Advanced|Advanced]]
-- [[..-Concepts-Targeting-And-Context|Targeting & Context]]
-- [[..-Concepts-Interceptors-And-Ordering|Interceptors & Ordering]]
-- [[..-Guides-Memory-Reclamation|Memory Reclamation]]
-- [[Runtime-Settings|Runtime Settings]]
+- [[Advanced-Emit-Shorthands|Emit Shorthands]]
+- [[Guides-Advanced|Advanced]]
+- [[Concepts-Targeting-And-Context|Targeting & Context]]
+- [[Concepts-Interceptors-And-Ordering|Interceptors & Ordering]]
+- [[Guides-Memory-Reclamation|Memory Reclamation]]
+- [[Reference-Runtime-Settings|Runtime Settings]]
 
 ## Execution Order
 

@@ -110,7 +110,7 @@ The release workflow creates:
   `ASSET-STORE-LISTING.json`, `EXPECTED-UPM-FIELDS.json`, and `MANIFEST.json`)
   staged and uploaded for the manual Unity Asset Store upload before npm
   publish; the release-time procedure is the
-  [[..-Runbooks-Asset-Store-Publishing|Asset Store Publishing runbook]]
+  [[Runbooks-Asset-Store-Publishing|Asset Store Publishing runbook]]
 
 The npm publish always runs before the GitHub Release update. The
 `.unitypackage` is a required asset, so a failed export blocks the entire

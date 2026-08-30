@@ -125,8 +125,8 @@ collection pools `DxPools` and the bus-owned context dictionary use. Idle
 sweeps run on a wall-clock cadence and through a Unity PlayerLoop hook;
 `IMessageBus.Trim` exposes the same sweep synchronously. Active
 registrations are never reclaimed. See the
-[[..-Guides-Memory-Reclamation|Memory Reclamation guide]] and
-[[..-Reference-Runtime-Settings|Runtime Settings reference]] for the full
+[[Guides-Memory-Reclamation|Memory Reclamation guide]] and
+[[Reference-Runtime-Settings|Runtime Settings reference]] for the full
 policy, tuning recommendations, and diagnostic counters.
 
 ## The Message Bus
@@ -153,6 +153,6 @@ Message flow: Interceptors > Handlers > Post-Processors.
 
 See also:
 
-- [[..-Concepts-Interceptors-And-Ordering|Interceptors and Ordering]]
-- [[..-Guides-Diagnostics|Diagnostics]]
-- [[..-Concepts-Message-Types|Message Types]]
+- [[Concepts-Interceptors-And-Ordering|Interceptors and Ordering]]
+- [[Guides-Diagnostics|Diagnostics]]
+- [[Concepts-Message-Types|Message Types]]

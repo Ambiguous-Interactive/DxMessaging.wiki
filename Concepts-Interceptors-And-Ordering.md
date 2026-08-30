@@ -609,5 +609,5 @@ Global Accept-All
 
 Related
 
-- [[Message-Types|Message Types]]
-- [[Listening-Patterns|Listening Patterns]]
+- [[Concepts-Message-Types|Message Types]]
+- [[Concepts-Listening-Patterns|Listening Patterns]]

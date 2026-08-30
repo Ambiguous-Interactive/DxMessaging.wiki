@@ -96,7 +96,7 @@ and `DxMessagingStaticState.Reset()` invalidates stale tokens. Each override
 allocates one sealed reference token.
 
 For the full list of fields, defaults, and tooltip text, see the
-[[..-Reference-Runtime-Settings|Runtime Settings reference]].
+[[Reference-Runtime-Settings|Runtime Settings reference]].
 
 ---
 
@@ -310,7 +310,7 @@ thread.
 
 ## See Also
 
-- [[..-Reference-Runtime-Settings|Runtime Settings reference]]
-- [[..-Advanced-Runtime-Configuration|Runtime Message Bus Configuration]]
-- [[Diagnostics]]
-- [[..-Architecture-Performance|Performance]]
+- [[Reference-Runtime-Settings|Runtime Settings reference]]
+- [[Advanced-Runtime-Configuration|Runtime Message Bus Configuration]]
+- [[Guides-Diagnostics|Diagnostics]]
+- [[Architecture-Performance|Performance]]

@@ -226,7 +226,7 @@ public DamageRequested(int Amount)
 
 **Why `partial`?** The `partial` keyword allows the source generator to add the generated code to your type in a separate file during compilation.
 
-**Want to learn more?** See [[..-Reference-Helpers|Helpers & Source Generation]] for the full explanation!
+**Want to learn more?** See [[Reference-Helpers|Helpers & Source Generation]] for the full explanation!
 
 ### Step 2: Listen for It
 
@@ -258,7 +258,7 @@ public sealed class DamageReceiver : MessageAwareComponent
 - Deactivates in `OnDisable()`
 - Cleans up in `OnDestroy()`
 
-> **Important**: If you override `Awake`, `OnEnable`, `OnDisable`, `OnDestroy`, or `RegisterMessageHandlers` on a `MessageAwareComponent`, call `base.X()` first or your handlers stop working silently. See the [[..-Reference-Analyzers#dxmsg006-missing-base-call|analyzer reference]].
+> **Important**: If you override `Awake`, `OnEnable`, `OnDisable`, `OnDestroy`, or `RegisterMessageHandlers` on a `MessageAwareComponent`, call `base.X()` first or your handlers stop working silently. See the [[Reference-Analyzers#dxmsg006-missing-base-call|analyzer reference]].
 
 ### Step 3: Send It
 
@@ -470,14 +470,14 @@ appear in this graph.
 ### MessagingComponent Inspector
 
 Inspect component-local registrations, buffers, provider warnings, and missing
-base-call diagnostics. See the [[..-Guides-Diagnostics|Diagnostics guide]] for
+base-call diagnostics. See the [[Guides-Diagnostics|Diagnostics guide]] for
 screenshots and the complete workflow.
 
 ## Performance at a Glance
 
 | Metric       | Traditional C# Events | DxMessaging                                                                        |
 | ------------ | --------------------- | ---------------------------------------------------------------------------------- |
-| **Speed**    | Direct callback path  | [[..-Architecture-Performance#latest-ci-performance-results|Current CI results]] |
+| **Speed**    | Direct callback path  | [[Architecture-Performance#latest-ci-performance-results|Current CI results]] |
 | **Memory**   | Can leak!             | Automatic cleanup (struct messages)                                                |
 | **Coupling** | Tight coupling        | Zero coupling                                                                      |
 
@@ -562,7 +562,7 @@ protected override void RegisterMessageHandlers() {
 ### "Is it slower than regular events?"
 
 It has more routing work than a direct callback. Read the
-[[..-Architecture-Performance#latest-ci-performance-results|current CI results]]
+[[Architecture-Performance#latest-ci-performance-results|current CI results]]
 for the measured cost on the published runner; do not rely on a fixed overhead
 because the difference changes by scenario, subscriber count, and backend.
 
@@ -620,11 +620,11 @@ If you checked all these, you are following best practices.
 
 Ready for more?
 
-1. **[[..-Concepts-Mental-Model|Mental Model]]** - Understand the philosophy
-1. **[[Getting-Started|Getting Started Guide]]** - Full guide with more details
-1. **[[..-Guides-Patterns|Common Patterns]]** - Real-world examples
-1. **[[..-Concepts-Message-Types|Message Types]]** - When to pick Untargeted, Targeted, or Broadcast
-1. **[[..-Guides-Diagnostics|Diagnostics]]** - Use Message Monitor, Flow Graph, and the Inspector
+1. **[[Concepts-Mental-Model|Mental Model]]** - Understand the philosophy
+1. **[[Getting-Started-Getting-Started|Getting Started Guide]]** - Full guide with more details
+1. **[[Guides-Patterns|Common Patterns]]** - Real-world examples
+1. **[[Concepts-Message-Types|Message Types]]** - When to pick Untargeted, Targeted, or Broadcast
+1. **[[Guides-Diagnostics|Diagnostics]]** - Use Message Monitor, Flow Graph, and the Inspector
 
 ---
 

@@ -1,6 +1,6 @@
 # What's New in 3.x
 
-[[Home|Back to Index]] | [[Overview]] | [[..-Guides-Migration-Guide|Migration Guide]]
+[[Getting-Started|Back to Index]] | [[Getting-Started-Overview|Overview]] | [[Guides-Migration-Guide|Migration Guide]]
 
 ---
 
@@ -8,7 +8,7 @@ This page highlights the user-visible improvements in the DxMessaging **3.x**
 line, written for people building games -- not a line-by-line history. For the
 complete, authoritative list (including patch fixes and in-progress work), see
 [`CHANGELOG.md`](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/CHANGELOG.md). New to DxMessaging? Start with the
-[[Visual-Guide|Visual Guide]] and the [[..-Guides-Migration-Guide|Migration Guide]]
+[[Getting-Started-Visual-Guide|Visual Guide]] and the [[Guides-Migration-Guide|Migration Guide]]
 instead; nothing here is required reading to get going.
 
 The public API you already use is unchanged across 3.x. The one behavior change
@@ -21,12 +21,12 @@ Message dispatch and registration are faster across the 3.x line, with the
 largest dispatch gains when one message reaches several handlers. Ordinary
 typed steady-state struct dispatch still allocates no managed objects.
 Stack-trace diagnostics and struct global accept-all dispatch are bounded
-allocating paths; the [[..-Reference-Faq#does-dxmessaging-allocate-memory-is-dispatch-zero-gc|allocation FAQ]]
+allocating paths; the [[Reference-Faq#does-dxmessaging-allocate-memory-is-dispatch-zero-gc|allocation FAQ]]
 describes those exceptions.
 
 Delivery behavior is unchanged: handlers keep their priority and registration
 order, and registration changes made during an emission take effect on the next
-emission. The [[..-Architecture-Performance|Performance]] page shows the
+emission. The [[Architecture-Performance|Performance]] page shows the
 current Standalone IL2CPP results. Compare Editor and player numbers only within
 the same backend.
 
@@ -48,13 +48,13 @@ as you type:
 - A runtime breadcrumb logs one loud editor error if a component's token is null
   on enable, catching the case where the analyzer was disabled or never ran.
 - Need to opt out deliberately? Apply
-  [[..-Reference-Analyzers#dxmsg008-opt-out-marker|`[DxIgnoreMissingBaseCall]`]]
+  [[Reference-Analyzers#dxmsg008-opt-out-marker|`[DxIgnoreMissingBaseCall]`]]
   to a class or method;
   the suppression stays auditable.
 
 Severity is tunable per project in `.editorconfig` (for example
 `dotnet_diagnostic.DXMSG006.severity = error`). Every diagnostic is documented in
-the [[..-Reference-Analyzers|Analyzers reference]].
+the [[Reference-Analyzers|Analyzers reference]].
 
 ## Project-wide settings
 
@@ -78,7 +78,7 @@ dedicated windows under **Tools > Wallstop Studios > DxMessaging**:
   outside those components require bus logs or counters. Filtering and JSON
   export help with dense scenes.
 
-See the [[..-Guides-Diagnostics|Diagnostics guide]] for the current semantics.
+See the [[Guides-Diagnostics|Diagnostics guide]] for the current semantics.
 Trace paths are recent evidence aggregates, not a replacement for a full
 architecture diagram.
 
@@ -95,8 +95,8 @@ reclaim memory from churned registrations:
   diagnostics, alongside new `RegisteredInterceptors`, `RegisteredPostProcessors`,
   and `RegisteredGlobalAcceptAll` counters.
 
-See the [[..-Guides-Memory-Reclamation|Memory Reclamation guide]] and the
-[[..-Reference-Runtime-Settings|Runtime Settings reference]].
+See the [[Guides-Memory-Reclamation|Memory Reclamation guide]] and the
+[[Reference-Runtime-Settings|Runtime Settings reference]].
 
 ## Re-register after a release
 
@@ -132,7 +132,7 @@ the legacy `GetInstanceID()` returned); older Unity keeps `GetInstanceID()`. Thi
 removes the deprecation warning on 6.4+ and keeps the package compiling on Unity
 6.5+, where `GetInstanceID()` becomes a compile error. The dispatch key, equality,
 and hashing are unchanged, and the supported floor stays Unity 2021.3. See the
-[[..-Reference-Compatibility|Compatibility reference]].
+[[Reference-Compatibility|Compatibility reference]].
 
 ## Easier dependency-injection wiring
 
@@ -146,12 +146,12 @@ tests can inject a fake clock through the container.
 
 ## Better tooling and docs
 
-- An [[..-Reference-Analyzers|Analyzers reference]] documents every `DXMSG###`
+- An [[Reference-Analyzers|Analyzers reference]] documents every `DXMSG###`
   diagnostic with severity, triggers, and code samples.
 - A shipped `llms.txt` plus README guidance lets AI assistants load accurate
   DxMessaging context.
 - Deregistration-speed benchmarks now measure teardown alongside registration, so
-  the published [[..-Architecture-Performance|Performance]] tables cover the full
+  the published [[Architecture-Performance|Performance]] tables cover the full
   lifecycle.
 
 ## Upgrading
@@ -160,5 +160,5 @@ There are no required code changes to move within 3.x. Review the
 [ToggleMessageHandler behavior change](#clearer-togglemessagehandler-semantics-behavior-change)
 above, then consult [`CHANGELOG.md`](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/CHANGELOG.md) for the complete list of
 changes and any in-progress work. Adopting DxMessaging for the first time? The
-[[..-Guides-Migration-Guide|Migration Guide]] walks through incremental
+[[Guides-Migration-Guide|Migration Guide]] walks through incremental
 adoption.

@@ -63,8 +63,8 @@ void OnBroadcast(in InstanceId source, in IBroadcastMessage message) { /* inspec
 
 ### Development Debug Dump
 
-Use [[..-Guides-Diagnostics#message-monitor|Message Monitor]] for recent
-emissions and [[..-Guides-Diagnostics#flow-graph|Flow Graph]] for loaded-scene
+Use [[Guides-Diagnostics#message-monitor|Message Monitor]] for recent
+emissions and [[Guides-Diagnostics#flow-graph|Flow Graph]] for loaded-scene
 `MessagingComponent` topology in the Editor. Add a global observer when a
 runtime build, direct bus registrations, automated export, or custom dashboard
 needs the same stream in code:
@@ -317,5 +317,5 @@ Tips
 
 Related
 
-- [[Interceptors-And-Ordering|Interceptors & Ordering]]
-- [[..-Guides-Diagnostics|Diagnostics]]
+- [[Concepts-Interceptors-And-Ordering|Interceptors & Ordering]]
+- [[Guides-Diagnostics|Diagnostics]]

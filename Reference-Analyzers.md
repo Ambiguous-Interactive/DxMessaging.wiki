@@ -1,6 +1,6 @@
 # Roslyn Analyzers & Diagnostics
 
-[[Reference|Back to Reference]] | [[Troubleshooting]] | [[Quick-Reference|Quick Reference]] | [[Faq|FAQ]]
+[[Reference-Reference|Back to Reference]] | [[Reference-Troubleshooting|Troubleshooting]] | [[Reference-Quick-Reference|Quick Reference]] | [[Reference-Faq|FAQ]]
 
 ---
 
@@ -506,7 +506,7 @@ For Unity 2021, the package-owned `[CustomEditor(typeof(MessageAwareComponent), 
 
 ## See also
 
-- [[Troubleshooting]] -- runtime symptoms and how they map to diagnostics.
-- [[..-Guides-Unity-Integration#important-inheritance-and-base-calls|Inheritance and base calls]] -- the inheritance contract this analyzer enforces.
-- [[..-Guides-Unity-Integration|Unity Integration]] -- broader Unity-side guidance for inheritance and lifecycle.
-- [[Quick-Reference|Quick Reference]] -- concise listing of all diagnostic IDs.
+- [[Reference-Troubleshooting|Troubleshooting]] -- runtime symptoms and how they map to diagnostics.
+- [[Guides-Unity-Integration#important-inheritance-and-base-calls|Inheritance and base calls]] -- the inheritance contract this analyzer enforces.
+- [[Guides-Unity-Integration|Unity Integration]] -- broader Unity-side guidance for inheritance and lifecycle.
+- [[Reference-Quick-Reference|Quick Reference]] -- concise listing of all diagnostic IDs.

@@ -286,7 +286,7 @@ string logOutput = bus.Log.ToString();
 
 > 💡 **Tip: String Messages**
 >
-> For lightweight string-based messaging, see [[..-Advanced-String-Messages|String Messages]].
+> For lightweight string-based messaging, see [[Advanced-String-Messages|String Messages]].
 
 ---
 

@@ -444,5 +444,5 @@ MessageRegistrationBuildOptions options = new MessageRegistrationBuildOptions
 
 ## See Also
 
-- [[Message-Bus-Providers|Message Bus Providers]] -- More on the provider system
-- [[Runtime-Configuration|Runtime Configuration]] -- Dynamic reconfiguration options
+- [[Advanced-Message-Bus-Providers|Message Bus Providers]] -- More on the provider system
+- [[Advanced-Runtime-Configuration|Runtime Configuration]] -- Dynamic reconfiguration options

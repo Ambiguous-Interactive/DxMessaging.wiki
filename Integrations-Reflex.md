@@ -1,6 +1,6 @@
 # DxMessaging + Reflex
 
-[[Home|Back to Integrations Overview]]
+[[Integrations|Back to Integrations Overview]]
 
 ## Overview
 
@@ -284,6 +284,6 @@ public sealed class DamageServiceTests
 
 ## Next steps
 
-- [[Zenject|Zenject Integration]] -- Zenject container wiring
-- [[Vcontainer|VContainer Integration]] -- VContainer lifetime scopes
-- [[..-Getting-Started|Back to Documentation Hub]] -- all DxMessaging guides
+- [[Integrations-Zenject|Zenject Integration]] -- Zenject container wiring
+- [[Integrations-Vcontainer|VContainer Integration]] -- VContainer lifetime scopes
+- [[Getting-Started|Back to Documentation Hub]] -- all DxMessaging guides

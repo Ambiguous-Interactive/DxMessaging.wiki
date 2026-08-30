@@ -1,6 +1,6 @@
 # DxMessaging Patterns: Real-World Solutions
 
-[[..-Getting-Started|Back to Index]] | [[..-Getting-Started-Getting-Started|Getting Started]] | [[..-Concepts-Message-Types|Message Types]] | [Samples](https://github.com/Ambiguous-Interactive/DxMessaging/tree/master/Samples~)
+[[Getting-Started|Back to Index]] | [[Getting-Started-Getting-Started|Getting Started]] | [[Concepts-Message-Types|Message Types]] | [Samples](https://github.com/Ambiguous-Interactive/DxMessaging/tree/master/Samples~)
 
 ---
 
@@ -850,7 +850,7 @@ From [Anti-ScriptableObject Architecture](https://github.com/cathei/AntiScriptab
 
 #### Recommended alternatives
 
-- **Dependency Injection** - Zenject, VContainer, Reflex (see [[..-Integrations|DxMessaging DI Integrations]])
+- **Dependency Injection** - Zenject, VContainer, Reflex (see [[Integrations|DxMessaging DI Integrations]])
 - **Reactive Systems** - UniRx, UniTask
 - **Messaging** - DxMessaging (this framework), MessagePipe
 - **Configuration Data** - Spreadsheet-based solutions (e.g., BakingSheet)
@@ -1092,7 +1092,7 @@ For SOA variables:
 - [Anti-ScriptableObject Architecture](https://github.com/cathei/AntiScriptableObjectArchitecture) - Detailed critique
 - [Ryan Hipple Unite 2017 Talk](https://www.youtube.com/watch?v=raQ3iHhE_Kk) - Original SOA presentation
 - [Unity Official Guide](https://unity.com/how-to/architect-game-code-scriptable-objects) - Unity's perspective
-- [[..-Integrations|DxMessaging DI Integrations]] - Better alternatives for dependency management
+- [[Integrations|DxMessaging DI Integrations]] - Better alternatives for dependency management
 - [Zenject](https://github.com/modesttree/Zenject) - Recommended DI framework
 - [VContainer](https://github.com/hadashiA/VContainer) - Lightweight DI alternative
 
@@ -1102,23 +1102,23 @@ For SOA variables:
 
 ### Learn the Basics First?
 
-- to [[..-Getting-Started-Getting-Started|Getting Started]] (10 min) -- Complete introduction
-- to [[..-Concepts-Message-Types|Message Types]] (10 min) -- When to use what
-- to [[..-Getting-Started-Visual-Guide|Visual Guide]] (5 min) -- Beginner-friendly pictures
+- to [[Getting-Started-Getting-Started|Getting Started]] (10 min) -- Complete introduction
+- to [[Concepts-Message-Types|Message Types]] (10 min) -- When to use what
+- to [[Getting-Started-Visual-Guide|Visual Guide]] (5 min) -- Beginner-friendly pictures
 
 ### Try Real Examples
 
 - to [Mini Combat sample](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) -- Working combat example
 - to [UI Buttons + Inspector sample](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/UI%20Buttons%20%2B%20Inspector/README.md) -- Interactive diagnostics
-- to [[..-Examples-End-To-End|End-to-End Example]] -- Complete feature walkthrough
+- to [[Examples-End-To-End|End-to-End Example]] -- Complete feature walkthrough
 
 ### Deep Dives
 
-- to [[..-Concepts-Interceptors-And-Ordering|Interceptors & Ordering]] -- Control execution flow
-- to [[..-Architecture-Design-And-Architecture|Design & Architecture]] -- Internals and optimizations
-- to [[..-Architecture-Performance|Performance]] -- Benchmarks and tuning
+- to [[Concepts-Interceptors-And-Ordering|Interceptors & Ordering]] -- Control execution flow
+- to [[Architecture-Design-And-Architecture|Design & Architecture]] -- Internals and optimizations
+- to [[Architecture-Performance|Performance]] -- Benchmarks and tuning
 
 ### Reference
 
-- to [[..-Reference-Quick-Reference|Quick Reference]] -- Cheat sheet
-- to [[..-Reference-Reference|API Reference]] -- Complete API
+- to [[Reference-Quick-Reference|Quick Reference]] -- Cheat sheet
+- to [[Reference-Reference|API Reference]] -- Complete API

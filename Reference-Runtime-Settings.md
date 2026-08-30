@@ -1,6 +1,6 @@
 # Runtime Settings
 
-[[Reference|Back to Reference]] | [[..-Guides-Memory-Reclamation|Memory Reclamation Guide]] | [[..-Advanced-Runtime-Configuration|Runtime Configuration]]
+[[Reference-Reference|Back to Reference]] | [[Guides-Memory-Reclamation|Memory Reclamation Guide]] | [[Advanced-Runtime-Configuration|Runtime Configuration]]
 
 ---
 
@@ -9,7 +9,7 @@ policy and pool sizing for DxMessaging. This page is the canonical reference
 for the asset, its parameters, and the public APIs that consume them.
 
 For tuning guidance and scenario-driven recommendations, see the
-[[..-Guides-Memory-Reclamation|Memory Reclamation guide]].
+[[Guides-Memory-Reclamation|Memory Reclamation guide]].
 
 ---
 
@@ -233,7 +233,7 @@ the defaulted fallback) rather than calling `Override` directly.
 
 ## See Also
 
-- [[..-Guides-Memory-Reclamation|Memory Reclamation guide]]
-- [[..-Advanced-Runtime-Configuration|Runtime Configuration]]
-- [[..-Guides-Diagnostics|Diagnostics]]
-- [[..-Architecture-Performance|Performance]]
+- [[Guides-Memory-Reclamation|Memory Reclamation guide]]
+- [[Advanced-Runtime-Configuration|Runtime Configuration]]
+- [[Guides-Diagnostics|Diagnostics]]
+- [[Architecture-Performance|Performance]]

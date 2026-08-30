@@ -1,6 +1,6 @@
 # Message Types: When and How to Use
 
-[[..-Getting-Started|Back to Index]] | [[..-Getting-Started-Getting-Started|Getting Started]] | [[..-Guides-Patterns|Patterns]] | [[..-Getting-Started-Visual-Guide|Visual Guide]]
+[[Getting-Started|Back to Index]] | [[Getting-Started-Getting-Started|Getting Started]] | [[Guides-Patterns|Patterns]] | [[Getting-Started-Visual-Guide|Visual Guide]]
 
 ---
 
@@ -208,16 +208,16 @@ void OnAnyTookDamage(in InstanceId source, in TookDamage m) => Track(source, m);
 
 ### Prerequisites
 
-- to [[..-Getting-Started-Getting-Started|Getting Started]] -- Understand the basics first
-- to [[..-Getting-Started-Visual-Guide|Visual Guide]] -- See the 3 types visualized
+- to [[Getting-Started-Getting-Started|Getting Started]] -- Understand the basics first
+- to [[Getting-Started-Visual-Guide|Visual Guide]] -- See the 3 types visualized
 
 #### Next Steps
 
-- to [[..-Guides-Patterns|Patterns]] -- Real-world examples of each type
-- to [[Listening-Patterns|Listening Patterns]] -- All the ways to receive messages
-- to [[Interceptors-And-Ordering|Interceptors & Ordering]] -- Control message flow
+- to [[Guides-Patterns|Patterns]] -- Real-world examples of each type
+- to [[Concepts-Listening-Patterns|Listening Patterns]] -- All the ways to receive messages
+- to [[Concepts-Interceptors-And-Ordering|Interceptors & Ordering]] -- Control message flow
 
 ##### Try It
 
-- to [[..-Getting-Started-Quick-Start|Quick Start]] -- Working example
+- to [[Getting-Started-Quick-Start|Quick Start]] -- Working example
 - to [Mini Combat sample](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) -- See all 3 types in action

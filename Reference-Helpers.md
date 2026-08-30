@@ -994,10 +994,10 @@ public readonly partial struct MessageA
 
 ## Related Documentation
 
-- **[[Reference|API Reference]]** -- Complete API documentation
-- **[[..-Concepts-Message-Types|Message Types]]** -- When to use Untargeted/Targeted/Broadcast
-- **[[Quick-Reference|Quick Reference]]** -- Cheat sheet
-- **[[..-Architecture-Design-And-Architecture|Design & Architecture]]** -- How source generation works internally
+- **[[Reference-Reference|API Reference]]** -- Complete API documentation
+- **[[Concepts-Message-Types|Message Types]]** -- When to use Untargeted/Targeted/Broadcast
+- **[[Reference-Quick-Reference|Quick Reference]]** -- Cheat sheet
+- **[[Architecture-Design-And-Architecture|Design & Architecture]]** -- How source generation works internally
 
 ## Summary
 

@@ -21,25 +21,25 @@ Notes
 
 ### Scriptable Object Architecture (SOA)
 
-DxMessaging can work alongside Scriptable Object Architecture patterns, though SOA has documented limitations. See [[..-Guides-Patterns#14-compatibility-with-scriptable-object-architecture-soa|Pattern 14: SOA Compatibility]] for detailed integration strategies, code examples, and migration paths.
+DxMessaging can work alongside Scriptable Object Architecture patterns, though SOA has documented limitations. See [[Guides-Patterns#14-compatibility-with-scriptable-object-architecture-soa|Pattern 14: SOA Compatibility]] for detailed integration strategies, code examples, and migration paths.
 
 #### Quick summary
 
 - [x] **Compatible** - DxMessaging can bridge with SOA systems
 - **Not recommended** - SOA has scalability and maintainability concerns ([detailed critique](https://github.com/cathei/AntiScriptableObjectArchitecture))
 - [x] **Best practice** - Use ScriptableObjects for immutable design data, DxMessaging for runtime events
-- to See [[..-Guides-Patterns#14-compatibility-with-scriptable-object-architecture-soa|SOA Integration Patterns]] for three coexistence strategies with code examples
+- to See [[Guides-Patterns#14-compatibility-with-scriptable-object-architecture-soa|SOA Integration Patterns]] for three coexistence strategies with code examples
 
 ### Dependency Injection (DI) Frameworks
 
 DxMessaging integrates with popular DI frameworks:
 
-- **Zenject** - See [[..-Integrations-Zenject|Zenject Integration Guide]]
-- **VContainer** - See [[..-Integrations-Vcontainer|VContainer Integration Guide]]
-- **Reflex** - See [[..-Integrations-Reflex|Reflex Integration Guide]]
+- **Zenject** - See [[Integrations-Zenject|Zenject Integration Guide]]
+- **VContainer** - See [[Integrations-Vcontainer|VContainer Integration Guide]]
+- **Reflex** - See [[Integrations-Reflex|Reflex Integration Guide]]
 
 DI and DxMessaging complement each other: DI manages dependencies/services, DxMessaging handles event communication.
 
 ### Other Unity Frameworks
 
-For comparisons with other messaging/event frameworks (UniRx, MessagePipe, Zenject Signals, etc.), see [[..-Architecture-Comparisons|Framework Comparisons]].
+For comparisons with other messaging/event frameworks (UniRx, MessagePipe, Zenject Signals, etc.), see [[Architecture-Comparisons|Framework Comparisons]].

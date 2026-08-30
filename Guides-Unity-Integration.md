@@ -55,7 +55,7 @@ public sealed class HealthComponent : MessageAwareComponent
 - **Don't hide Unity methods** with `new` (e.g., `new void OnEnable()`); always `override` and call `base.*`.
 
 !!! tip "Diagnostics & Analyzer"
-DxMessaging ships a Roslyn analyzer + Inspector overlay that catches missing base calls at compile time and surfaces them as a HelpBox at the top of the offending component's Inspector. See the [[Inspector-Overlay|Inspector Overlay & Base-Call Warnings]] guide for the day-to-day workflow, or the [[..-Reference-Analyzers|Roslyn Analyzers & Diagnostics]] reference for every diagnostic id and the suppression-precedence ordering.
+DxMessaging ships a Roslyn analyzer + Inspector overlay that catches missing base calls at compile time and surfaces them as a HelpBox at the top of the offending component's Inspector. See the [[Guides-Inspector-Overlay|Inspector Overlay & Base-Call Warnings]] guide for the day-to-day workflow, or the [[Reference-Analyzers|Roslyn Analyzers & Diagnostics]] reference for every diagnostic id and the suppression-precedence ordering.
 
 ## Registration timing
 
@@ -138,6 +138,6 @@ msg.EmitGameObjectTargeted(gameObject);
 
 Related
 
-- [[..-Getting-Started-Quick-Start|Quick Start]]
-- [[Patterns]]
-- [[Diagnostics|Diagnostics (Inspector)]]
+- [[Getting-Started-Quick-Start|Quick Start]]
+- [[Guides-Patterns|Patterns]]
+- [[Guides-Diagnostics|Diagnostics (Inspector)]]

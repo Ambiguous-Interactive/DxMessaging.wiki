@@ -2,7 +2,7 @@
 
 This runbook is the developer/ops reference for how DxMessaging's published
 performance numbers are produced. The user-facing page that shows the rendered
-tables is [[..-Architecture-Performance|Performance Benchmarks]]; this runbook
+tables is [[Architecture-Performance|Performance Benchmarks]]; this runbook
 covers the methodology behind those tables, the CI configuration that runs them,
 the scenario taxonomy, baseline capture, the automatic pull-request evidence and the
 local-only smoke gate, and how to add or bump a comparison library.
@@ -648,7 +648,7 @@ re-renders and, if the doc OR the baseline moved, commits both
 `docs/architecture/perf-baseline.csv` directly to the default branch. The
 auto-commit mechanics (the GitHub App token, branch-protection bypass, and the
 `paths-ignore` loop break covering both files) are in the
-[[Perf-Numbers-Auto-Commit|perf-numbers auto-commit runbook]].
+[[Runbooks-Perf-Numbers-Auto-Commit|perf-numbers auto-commit runbook]].
 
 ### Editor-vs-player rationale
 
