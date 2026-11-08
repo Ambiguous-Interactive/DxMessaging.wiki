@@ -1,16 +1,20 @@
-# Quick Start - Your First Message in 5 Minutes
+# Quick Start - Your First Message
+
+<a id="quick-start-your-first-message-in-5-minutes"></a>
 
 [[Getting-Started|Back to Index]] | [[Getting-Started-Getting-Started|Getting Started]] | [[Getting-Started-Visual-Guide|Visual Guide]] | [Samples](https://github.com/Ambiguous-Interactive/DxMessaging/tree/master/Samples~)
 
 ---
 
-**Goal:** Get a working message system in 5 minutes. Copy the scripts, add two components, and run.
+**Goal:** Build a working message system. Copy the scripts, add two components, and run.
 
 **Stuck?** -> [[Reference-Troubleshooting|Troubleshooting]] | [[Reference-Faq|FAQ]]
 
 ---
 
-## Step 0: Install (30 seconds)
+## Step 0: Install
+
+<a id="step-0-install-30-seconds"></a>
 
 Unity Package Manager -> Add package from git URL:
 
@@ -138,16 +142,16 @@ to learn when a global announcement or source-bound event fits better than this 
 ## Next Steps
 
 - **Understand What You Did**
-  - -> [[Concepts-Mental-Model|Mental Model]] (10 min) - Philosophy and first principles
-  - -> [[Getting-Started-Getting-Started|Getting Started Guide]] (10 min) - Full explanation with examples
-  - -> [[Getting-Started-Visual-Guide|Visual Guide]] (5 min) - Pictures and analogies
+  - -> [[Concepts-Mental-Model|Mental Model]] - Philosophy and first principles
+  - -> [[Getting-Started-Getting-Started|Getting Started Guide]] - Full explanation with examples
+  - -> [[Getting-Started-Visual-Guide|Visual Guide]] - Pictures and analogies
 - **Try Real Examples**
   - -> [Mini Combat sample](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) - Working combat example
   - -> [UI Buttons + Inspector sample](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/UI%20Buttons%20%2B%20Inspector/README.md) - See diagnostics in action
 - **Go Deeper**
-  - -> [[Concepts-Message-Types|Message Types]] (10 min) - When to use which type
-  - -> [[Guides-Patterns|Common Patterns]] (15 min) - Real-world solutions
-  - -> [[Concepts-Interceptors-And-Ordering|Interceptors & Ordering]] (10 min) - Advanced control
+  - -> [[Concepts-Message-Types|Message Types]] - When to use which type
+  - -> [[Guides-Patterns|Common Patterns]] - Real-world solutions
+  - -> [[Concepts-Interceptors-And-Ordering|Interceptors & Ordering]] - Advanced control
 - **Reference**
   - -> [[Reference-Quick-Reference|Quick Reference]] - Cheat sheet
   - -> [[Reference-Reference|API Reference]] - Complete API

@@ -6,10 +6,10 @@ This is the documentation for DxMessaging, a type-safe messaging system for Unit
 
 ```mermaid
 flowchart TD
-    Start[START HERE<br/>Visual Guide<br/>5 minutes]
-    Start --> Quick[Quick Start<br/>5 min]
-    Start --> Getting[Getting Started<br/>10 min]
-    Start --> Overview[Overview<br/>5 min]
+    Start[START HERE<br/>Visual Guide]
+    Start --> Quick[Quick Start]
+    Start --> Getting[Getting Started]
+    Start --> Overview[Overview]
     Quick --> Patterns[Patterns & Samples<br/>Hands-on!]
     Getting --> Patterns
     Overview --> Patterns
@@ -38,22 +38,22 @@ flowchart TD
 
 **Never used a messaging system before?** Start here:
 
-1. **[[Concepts-Mental-Model|Mental Model]]** - How to think about DxMessaging (10 min)
-1. **[[Getting-Started-Visual-Guide|Visual Guide]]** - Beginner-friendly visual introduction (5 min)
-1. **[[Getting-Started-Getting-Started|Getting Started Guide]]** - Walkthrough with code examples (10 min)
-1. **[[Getting-Started-Quick-Start|Quick Start]]** - Your first working message (5 min)
-1. **[[Getting-Started-Overview|Overview]]** - What DxMessaging is and why it exists (5 min)
+1. **[[Concepts-Mental-Model|Mental Model]]** - How to think about DxMessaging
+1. **[[Getting-Started-Visual-Guide|Visual Guide]]** - Beginner-friendly visual introduction
+1. **[[Getting-Started-Getting-Started|Getting Started Guide]]** - Walkthrough with code examples
+1. **[[Getting-Started-Quick-Start|Quick Start]]** - Your first working message
+1. **[[Getting-Started-Overview|Overview]]** - What DxMessaging is and why it exists
 
 ## Learning Path
 
 ### For Absolute Beginners (Never Used Messaging Before)
 
-1. Read [[Concepts-Mental-Model|Mental Model]] (10 min) - Philosophy first!
-1. Read [[Getting-Started-Visual-Guide|Visual Guide]] (5 min) - Pictures and analogies!
-1. Read [[Getting-Started-Getting-Started|Getting Started]] (10 min) - Complete introduction
-1. Try [[Getting-Started-Quick-Start|Quick Start]] (5 min) - Hands-on tutorial
-1. Understand [[Concepts-Message-Types|Message Types]] (10 min) - When to use what
-1. Study [[Guides-Patterns|Common Patterns]] (15 min) - Real examples
+1. Read [[Concepts-Mental-Model|Mental Model]] - Philosophy first!
+1. Read [[Getting-Started-Visual-Guide|Visual Guide]] - Pictures and analogies!
+1. Read [[Getting-Started-Getting-Started|Getting Started]] - Complete introduction
+1. Try [[Getting-Started-Quick-Start|Quick Start]] - Hands-on tutorial
+1. Understand [[Concepts-Message-Types|Message Types]] - When to use what
+1. Study [[Guides-Patterns|Common Patterns]] - Real examples
 
 ### For Advanced Users
 
@@ -69,7 +69,7 @@ flowchart TD
 - **[[Getting-Started-Visual-Guide|Visual Guide]]** - Beginner-friendly visual introduction with pictures and analogies
 - **[[Getting-Started-Getting-Started|Getting Started]]** - Complete beginner's guide with mental models
 - **[[Getting-Started-Overview|Overview]]** - What and why
-- **[[Getting-Started-Quick-Start|Quick Start]]** - First message in 5 minutes
+- **[[Getting-Started-Quick-Start|Quick Start]]** - Define, register, and emit your first message
 - **[[Concepts-Message-Types|Message Types]]** - When to use Untargeted/Targeted/Broadcast
 - **[[Architecture-Comparisons|Comparisons]]** - DxMessaging vs C# Events, UnityEvents, SendMessage
 
@@ -186,11 +186,11 @@ flowchart LR
 
 ### Must-Read Docs (In Order)
 
-1. **[[Getting-Started-Getting-Started|Getting Started]]** - Start here! (10 min)
-1. **[[Concepts-Message-Types|Message Types]]** - Choose the right type (10 min)
-1. **[[Guides-Patterns|Patterns]]** - See real examples (15 min)
-1. **[[Guides-Diagnostics|Diagnostics]]** - Debug like a pro (10 min)
-1. **[[Architecture-Design-And-Architecture|Design & Architecture]]** - Understand the internals (30 min)
+1. **[[Getting-Started-Getting-Started|Getting Started]]** - Start here!
+1. **[[Concepts-Message-Types|Message Types]]** - Choose the right type
+1. **[[Guides-Patterns|Patterns]]** - See real examples
+1. **[[Guides-Diagnostics|Diagnostics]]** - Debug like a pro
+1. **[[Architecture-Design-And-Architecture|Design & Architecture]]** - Understand the internals
 
 ### Feature-Specific
 
@@ -211,7 +211,8 @@ From [[Architecture-Comparisons|Comparisons]]:
 | Lifecycle Safety | Auto        | Manual    | Unity       | Manual     |
 | Execution Order  | Priority    | Random    | Random      | Random     |
 | Observability    | Built-in    | No        | No          | No         |
-| Performance      | Zero-alloc  | Good      | Boxing      | Good       |
+
+See the [[Reference-Faq#does-dxmessaging-allocate-memory-is-dispatch-zero-gc|DxMessaging allocation contract and exceptions]] before choosing a dispatch path.
 
 ## Search by Topic
 
@@ -298,19 +299,19 @@ From [[Architecture-Comparisons|Comparisons]]:
 
 ## Quick Start Path
 
-**Absolute Beginner?** Follow this 40-minute path:
+**New to messaging?** Follow these steps:
 
-1. 10 min: [[Concepts-Mental-Model|Mental Model]] - Understand the philosophy first!
-1. 5 min: [[Getting-Started-Visual-Guide|Visual Guide]] - Pictures & analogies
-1. 10 min: [[Getting-Started-Getting-Started|Getting Started]] - Deep dive
-1. 5 min: [[Getting-Started-Quick-Start|Quick Start]] - Hands-on code
-1. 10 min: Try a [Sample](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) - See it in action
+1. [[Concepts-Mental-Model|Mental Model]] - Understand the philosophy first!
+1. [[Getting-Started-Visual-Guide|Visual Guide]] - Pictures & analogies
+1. [[Getting-Started-Getting-Started|Getting Started]] - Deep dive
+1. [[Getting-Started-Quick-Start|Quick Start]] - Hands-on code
+1. Try a [Sample](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md) - See it in action
 
 **Want to go deep?** Continue with:
 
-1. 15 min: [[Guides-Patterns|Patterns]]
-1. 20 min: [[Concepts-Interceptors-And-Ordering|Interceptors & Ordering]]
-1. 30 min: [[Architecture-Design-And-Architecture|Design & Architecture]]
+1. [[Guides-Patterns|Patterns]]
+1. [[Concepts-Interceptors-And-Ordering|Interceptors & Ordering]]
+1. [[Architecture-Design-And-Architecture|Design & Architecture]]
 
 ---
 
