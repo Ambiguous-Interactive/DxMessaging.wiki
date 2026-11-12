@@ -1,5 +1,9 @@
 # Runtime Settings
 
+Explicit [[Guides-Sticky-Messages|sticky state]] has no eviction setting. `Trim` and the
+idle-eviction settings preserve retained current values. Publishers own their lifetime through
+replacement and `ClearLatest<T>`; reset clears the built-in default bus's state.
+
 [[Reference-Reference|Back to Reference]] | [[Guides-Memory-Reclamation|Memory Reclamation Guide]] | [[Advanced-Runtime-Configuration|Runtime Configuration]]
 
 ---
