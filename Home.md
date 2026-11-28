@@ -9,28 +9,20 @@ hide:
 
 ## AI Assistance Disclosure
 
-DxMessaging began as an original project around 2014 and remains actively developed and used today.
-Over the past two years, I (wallstop) have been using LLMs to help improve the library's quality and
-performance, expand its tests, and create user-facing documentation. There is always a human in
-the loop: I actively review all changes and read through all user-facing copy. I share this so you
-can make an informed decision about using the project.
+DxMessaging began as an original project around 2014 and remains actively developed and used today. Over the past two years, I (wallstop) have been using LLMs to help improve the
+library's quality and performance, expand its tests, and create user-facing documentation. There is always a human in the loop: I actively review all changes and read through all
+user-facing copy. I share this so you can make an informed decision about using the project.
 
 DxMessaging is free and will remain free forever. No paid editions, paid upgrades, or feature charges.
 
 ## Start Here
 
-- [[Getting-Started-Quick-Start|Quick Start]] - Define, register, and emit
-  your first message.
-- [[Concepts-Mental-Model|Mental Model]] - Choose between untargeted,
-  targeted, and broadcast messages.
-- [[Guides-Diagnostics#message-monitor|Message Monitor]] - Inspect emissions,
-  filters, contexts, and captured call sites.
-- [[Guides-Diagnostics#flow-graph|Flow Graph]] - Inspect loaded-scene
-  `MessagingComponent` routes and delivery evidence.
-- [[Guides-Inspector-Overlay|Inspector Tools]] - Catch base-call mistakes and
-  inspect component-local diagnostics.
-- [[Architecture-Performance|Performance]] - Read the current published
-  benchmark tables.
+- [[Getting-Started-Quick-Start|Quick Start]] - Define, register, and emit your first message.
+- [[Concepts-Mental-Model|Mental Model]] - Choose between untargeted, targeted, and broadcast messages.
+- [[Guides-Diagnostics#message-monitor|Message Monitor]] - Inspect emissions, filters, contexts, and captured call sites.
+- [[Guides-Diagnostics#flow-graph|Flow Graph]] - Inspect loaded-scene `MessagingComponent` routes and delivery evidence.
+- [[Guides-Inspector-Overlay|Inspector Tools]] - Catch base-call mistakes and inspect component-local diagnostics.
+- [[Architecture-Performance|Performance]] - Read the current published benchmark tables.
 
 ## Install
 
@@ -69,8 +61,7 @@ See the [[Getting-Started-Install|Install Guide]] for scoped registry, Git URL, 
   </section>
 </div>
 
-See the [[Reference-Faq#does-dxmessaging-allocate-memory-is-dispatch-zero-gc|allocation contract and exceptions]]
-before choosing a dispatch path or enabling diagnostics.
+See the [[Reference-Faq#does-dxmessaging-allocate-memory-is-dispatch-zero-gc|allocation contract and exceptions]] before choosing a dispatch path or enabling diagnostics.
 
 ## Next
 

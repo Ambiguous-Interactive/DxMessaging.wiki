@@ -116,16 +116,16 @@ flowchart TD
 
 ### Unity Samples (Importable!)
 
-For a UPM install, use the **Samples** tab on the DxMessaging package. For a classic asset
-package, open `Assets/WallstopStudios/DxMessaging/Samples`.
-See [[Getting-Started-Install#from-releases|installation instructions]] for both formats.
+For a UPM install, use the **Samples** tab on the DxMessaging package. For a classic asset package, open `Assets/WallstopStudios/DxMessaging/Samples`. See
+[[Getting-Started-Install#from-releases|installation instructions]] for both formats.
 
 - **[Mini Combat](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/Mini%20Combat/README.md)** - Interactive combat demo with Heal/Damage messages
   - Perfect first example to understand message flow
   - Shows Targeted and Broadcast messages in action
   - Complete working scene you can play with
 
-- **[UI Buttons + Inspector](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/UI%20Buttons%20%2B%20Inspector/README.md)** - Zero-setup button and diagnostics scene
+- **[UI Buttons + Inspector](https://github.com/Ambiguous-Interactive/DxMessaging/blob/master/Samples~/UI%20Buttons%20%2B%20Inspector/README.md)** - Zero-setup button and
+  diagnostics scene
   - Emit typed and GameObject-targeted messages from the Game view
   - Compare typed handlers with accept-all diagnostic observation
   - Inspect token-local diagnostics that are disposed with the observer
@@ -160,7 +160,8 @@ From [[Guides-Patterns|Common Patterns]]:
 - **Debug message flow** - Use [[Guides-Diagnostics|Diagnostics]]
 - **Optimize performance** - Read [[Architecture-Design-And-Architecture#performance-optimizations|Performance Tips]]
 - **Isolate tests** - Create [[Guides-Patterns#6-local-bus-islands|Local Bus Islands]]
-- **Use dependency injection** - [[Integrations-Zenject|DxMessaging + Zenject]], [[Integrations-Vcontainer|DxMessaging + VContainer]], [[Integrations-Reflex|DxMessaging + Reflex]]
+- **Use dependency injection** - [[Integrations-Zenject|DxMessaging + Zenject]], [[Integrations-Vcontainer|DxMessaging + VContainer]],
+  [[Integrations-Reflex|DxMessaging + Reflex]]
 - **Configure buses at runtime** - See [[Advanced-Runtime-Configuration|Runtime Configuration]]
 - **Use message bus providers** - Learn [[Advanced-Message-Bus-Providers|Message Bus Providers]]
 
