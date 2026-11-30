@@ -19,7 +19,8 @@ This combination provides:
 
 ## Supported Frameworks
 
-These are setup fragments for the callbacks named below. Each helper registers a new bus for its container. Follow the linked guides to register builders and services.
+These are setup fragments for the callbacks named below. Each helper registers a new bus for its container. Follow the linked guides to register builders and services. On Unity
+6.6, start with the [[Guides-Migration-Guide#upgrade-optional-integrations-for-unity-66|optional integration version floors]] before configuring a container.
 
 ### [[Integrations-Vcontainer|VContainer]]
 
